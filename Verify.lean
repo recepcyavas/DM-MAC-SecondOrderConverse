@@ -18,6 +18,12 @@ run_cmd do
   let mut count : Nat := 0
   let mut modules : NameSet := {}
   let mut seen : NameSet := {}
+  for file in ← IO.FS.readDir "DMMACProof" do
+    if file.path.extension == some "lean" then
+      let some stem := file.path.fileStem | throwError "Missing module name for {file.path}"
+      let mod := Name.str `DMMACProof stem
+      unless env.header.moduleNames.contains mod do
+        throwError "Source module {mod} is missing from the root imports"
   for (name, _) in env.constants.toList do
     let some idx := env.getModuleIdxFor? name | continue
     let mod := env.header.moduleNames[idx.toNat]!
@@ -37,7 +43,12 @@ run_cmd do
 #print axioms DMMAC.Submission.corollaryOne
 #print axioms DMMAC.BinaryAdditive.propositionOne
 #print axioms DMMAC.Submission.propositionTwo
+#print axioms DMMAC.Submission.propositionThree
 #print axioms DMMAC.Submission.propositionFour
 #print axioms DMMAC.Submission.theoremThree
 #print axioms DMMAC.Submission.propositionFive
+#print axioms DMMAC.Submission.scalar_bound_at_optimizer
+#print axioms DMMAC.AsymmetricExample.strict_for_every_error
+#print axioms DMMAC.Submission.CellIntegral.lemmaTwelve
+#print axioms DMMAC.Submission.generalizedAdder_fixedFloor_bounds
 

@@ -33,11 +33,17 @@ lake build +DMMACProof.SubmissionConverse
 | Corollary 1, matching second-order expansion | `DMMAC.Submission.corollaryOne` | [SubmissionConverse.lean](DMMACProof/SubmissionConverse.lean) |
 | Proposition 1, binary additive-noise example | `DMMAC.BinaryAdditive.propositionOne` | [SubmissionBinary.lean](DMMACProof/SubmissionBinary.lean) |
 | Proposition 2, i.i.d. versus constant-composition coding and equality conditions | `DMMAC.Submission.propositionTwo` | [SubmissionIID.lean](DMMACProof/SubmissionIID.lean) |
-| Proposition 3, selection of message subsets | `DMMAC.Literature.tanSelection` and its finite-code application | [RectangleSelection.lean](DMMACProof/RectangleSelection.lean) |
+| Proposition 3, selection of message subsets | `DMMAC.Submission.propositionThree` | [SubmissionCodingLiterature.lean](DMMACProof/SubmissionCodingLiterature.lean) |
 | Proposition 4, dependence across channel uses | `DMMAC.Submission.propositionFour` | [SubmissionAdder.lean](DMMACProof/SubmissionAdder.lean) |
 | Theorem 3 and Proposition 5, generalized adders and both channel examples | `DMMAC.Submission.theoremThree`, `DMMAC.Submission.propositionFive` | [SubmissionAdder.lean](DMMACProof/SubmissionAdder.lean) |
 
 The code uses positive blocklengths `n = k + 1`, natural logarithms, deterministic encoders and decoder, and average error under independent uniform messages. The public theorem statements specify their hypotheses on the channel, maximizing input distribution, weight and error probability. The equality in Corollary 1 means that after subtracting the first- and second-order terms, the remaining term is little-o of the square root of the blocklength.
+
+Theorem 2 uses the Gaussian integral in Lemma 12 to select one pair of cells for all characteristic-function arguments. The scalar upper bound and its strictness at positive-definite dispersion are proved in Section II-D. For the asymmetric channel following Proposition 2, Lean verifies the optimizer, the channel conditions and strict inequality for every admissible error probability. [Cell selection](DMMACProof/SubmissionCellIntegral.lean) · [Scalar bound](DMMACProof/SubmissionScalarBound.lean) · [Asymmetric example](DMMACProof/SubmissionAsymmetricExample.lean)
+
+For Section V, the fixed-floor reference estimates include the divergence of the original retained output law. The operational proof of Theorem 3 uses a mixture-smoothed reference in the Gaussian approximation and final testing step. [Fixed-floor bounds](DMMACProof/SubmissionAdderFloorApplication.lean) · [Generalized-adder expansion](DMMACProof/TheoremThree.lean)
+
+To reproduce the four decimal approximations for the asymmetric example, run `python checks/asymmetric_coefficients.py` with Python 3. The script uses the Python standard library and compares two quadrature orders. [Numerical calculation](checks/asymmetric_coefficients.py)
 
 ## Dependencies
 

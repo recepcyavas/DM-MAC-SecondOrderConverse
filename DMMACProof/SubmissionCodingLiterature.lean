@@ -39,5 +39,13 @@ theorem theoremOne (W : Channel X₁ X₂ Y) (α : Set.Ioc (0:ℝ) 1)
         cStar W ⟨k+1, Nat.succ_pos k⟩ ε α :=
   secondOrder_achievability W ε α hp hgap (Literature.scarlettLocal W ε)
 
+/-- Proposition 3. Apply the published finite-table selection to the success
+probabilities of this particular code. The rectangle contains the size,
+success-probability and product-test estimates. -/
+theorem propositionThree (W : Channel X₁ X₂ Y) {n M₁ M₂ : ℕ}
+    (c : Code X₁ X₂ Y n M₁ M₂) {ε η : ℝ} (hc : IsCode W ε c)
+    (hη₀ : 0 < η) (hη₁ : η < 1) : Nonempty (SelectedRectangle W c ε η) :=
+  rectangular_subcode_of_tan W c hc hη₀ hη₁ Literature.tanSelection
+
 end DMMAC.Submission
 

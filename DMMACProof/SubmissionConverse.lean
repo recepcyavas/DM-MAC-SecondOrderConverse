@@ -2,7 +2,7 @@ import DMMACProof.SubmissionCodingLiterature
 import DMMACProof.SubmissionConverseOptimality
 import DMMACProof.GaussianSumCoefficient
 import DMMACProof.SubmissionConverseLiterature
-import DMMACProof.TheoremTwo
+import DMMACProof.SubmissionCellIntegral
 
 /-! # Theorem 2 and Corollary 1 of manuscript v9.0.4 -/
 
@@ -24,7 +24,7 @@ theorem theoremTwo (W : Channel X₁ X₂ Y) (α : Set.Ioc (0 : ℝ) 1)
     (hOpt : IsUniqueProductMaximizer W α p₁ p₂) (hGap : positiveGap W p₁ p₂)
     (hRank : outputRankCondition W p₁ p₂) (hTwo : twoUseCondition W p₁ p₂)
     (ε : Set.Ioo (0 : ℝ) 1) : converseUpper W ε α p₁ p₂ :=
-  DMMAC.theoremTwo W α p₁ p₂ (Literature.scarlettLocal W)
+  DMMAC.Submission.CellIntegral.theoremTwo W α p₁ p₂ (Literature.scarlettLocal W)
     Literature.tanSelection Literature.vershyninSubgaussian Literature.scalarHansonWrightMGF
     Literature.vanHandelComparison Literature.huaDensityCoupling Literature.caffarelliTransport
     Literature.gaussianLipschitzConcentration Literature.chenCumulants
