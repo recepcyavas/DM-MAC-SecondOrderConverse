@@ -1,0 +1,10 @@
+name = "dmmacproof"
+defaultTargets = ["DMMACProof"]
+
+[[require]]
+name = "infotheorylib"
+git = "https://github.com/matteonerini/infotheorylib"
+rev = "954e935d696f66d5402fc0fcf6126829d8da4dff"
+
+[[lean_lib]]
+name = "DMMACProof"

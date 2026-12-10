@@ -1,0 +1,66 @@
+# DM-MAC Second-Order Converse
+
+This repository accompanies version 9.0.4 of *Second-Order Asymptotics of the Maximum Weighted Sum Rate for Discrete Memoryless Multiple-Access Channels* by Recep Can Yavas and Vincent Y. F. Tan. It contains the Lean 4 proofs of the paper’s achievability and converse bounds, the matching expansion, the dependent-input construction, and the generalized-adder result.
+
+## Check the proofs
+
+Install Git and [elan, the Lean toolchain manager](https://github.com/leanprover/elan). Use a GitHub account with read access to clone this private repository. From a terminal, run
+
+```sh
+git clone https://github.com/recepcyavas/DM-MAC-SecondOrderConverse.git
+cd DM-MAC-SecondOrderConverse
+lake exe cache get
+lake build
+lake env lean Verify.lean
+```
+
+The same commands work in PowerShell. Elan reads [lean-toolchain](lean-toolchain) and installs the specified compiler when needed. The first command inside the checkout downloads compiled mathlib dependencies. Lake reads [lake-manifest.json](lake-manifest.json) to fetch the exact package revisions. Subsequent builds reuse files in `.lake/`. A successful build ends with `Build completed successfully`.
+
+[Verify.lean](Verify.lean) checks the transitive axioms of every declaration from a project module imported by [DMMACProof.lean](DMMACProof.lean). It exits with an error for an axiom outside its explicit list, including Lean’s placeholder axiom `sorryAx`. It also prints separate axiom reports for the main theorems and examples.
+
+To check the main converse alone, run
+
+```sh
+lake build +DMMACProof.SubmissionConverse
+```
+
+## Where to read the proofs
+
+| Manuscript result | Lean declaration | File |
+| --- | --- | --- |
+| Theorem 1, achievability | `DMMAC.Submission.theoremOne` | [SubmissionCodingLiterature.lean](DMMACProof/SubmissionCodingLiterature.lean) |
+| Theorem 2, converse for every weight in (0,1] | `DMMAC.Submission.theoremTwo` | [SubmissionConverse.lean](DMMACProof/SubmissionConverse.lean) |
+| Corollary 1, matching second-order expansion | `DMMAC.Submission.corollaryOne` | [SubmissionConverse.lean](DMMACProof/SubmissionConverse.lean) |
+| Proposition 1, binary additive-noise example | `DMMAC.BinaryAdditive.propositionOne` | [SubmissionBinary.lean](DMMACProof/SubmissionBinary.lean) |
+| Proposition 2, i.i.d. versus constant-composition coding and equality conditions | `DMMAC.Submission.propositionTwo` | [SubmissionIID.lean](DMMACProof/SubmissionIID.lean) |
+| Proposition 3, selection of message subsets | `DMMAC.Literature.tanSelection` and its finite-code application | [RectangleSelection.lean](DMMACProof/RectangleSelection.lean) |
+| Proposition 4, dependence across channel uses | `DMMAC.Submission.propositionFour` | [SubmissionAdder.lean](DMMACProof/SubmissionAdder.lean) |
+| Theorem 3 and Proposition 5, generalized adders and both channel examples | `DMMAC.Submission.theoremThree`, `DMMAC.Submission.propositionFive` | [SubmissionAdder.lean](DMMACProof/SubmissionAdder.lean) |
+
+The code uses positive blocklengths `n = k + 1`, natural logarithms, deterministic encoders and decoder, and average error under independent uniform messages. The public theorem statements specify their hypotheses on the channel, maximizing input distribution, weight and error probability. The equality in Corollary 1 means that after subtracting the first- and second-order terms, the remaining term is little-o of the square root of the blocklength.
+
+## Dependencies
+
+| Component | Pinned version | Role |
+| --- | --- | --- |
+| [Lean](https://github.com/leanprover/lean4/releases/tag/v4.36.0) and Lake | Lean 4.36.0 | Compiler, kernel and build system |
+| [InfoTheoryLib](https://github.com/matteonerini/infotheorylib/tree/954e935d696f66d5402fc0fcf6126829d8da4dff) | `954e935d696f66d5402fc0fcf6126829d8da4dff` | Finite probability, entropy, mutual information and the MAC coding model |
+| [mathlib](https://github.com/leanprover-community/mathlib4/tree/fc4f59e577feb1a4956671bc04ac18aaaf8cd842) | `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` | Measure theory, Gaussian laws, linear algebra, calculus and asymptotics |
+
+The Lake manifest also pins the transitive packages required by these libraries.
+
+## Results used from the literature
+
+The formalization accepts the cited published and arXiv results as named mathematical axioms. Their statements live in the `DMMAC.Literature` namespace. Their original proofs are not repeated in Lean. The local proofs supply the hypotheses at each application and derive the paper’s conclusions from them. For example, the use of the constant-composition inner bound checks the active constraints at the chosen rate pair and converts the individual-user offsets into user-1 and sum-rate offsets.
+
+| Input | Source and location |
+| --- | --- |
+| Constant-composition inner bounds | Scarlett, Martinez and Guillén i Fàbregas, Theorem 1 and equations (20)–(21). [Paper](https://arxiv.org/abs/1303.6167) |
+| Rectangle selection | Tan, Proposition 10(i). [Paper](https://arxiv.org/abs/2609.18013v1) |
+| Subgaussian bounds and the scalar Hanson–Wright estimate | Vershynin, *High-Dimensional Probability*, second edition, Proposition 2.6.1 and the proof of Theorem 6.2.2. [Author’s book page](https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.html) |
+| Gaussian comparison and coupling | Van Handel, Theorem 1.1, and Hua, Song and Tudose, Proposition 3.3. [Comparison](https://arxiv.org/abs/2512.18588), [coupling](https://arxiv.org/abs/2605.10908) |
+| Gaussian contraction, concentration and cumulants | Caffarelli, *Monotonicity Properties of Optimal Transportation and the FKG and Related Inequalities*, Theorem 11. Boucheron, Lugosi and Massart, *Concentration Inequalities*, Theorem 5.5. Chen, Chewi, Lu and Zhang, Lemma C.4. [Concentration](https://academic.oup.com/book/26549), [cumulants](https://arxiv.org/abs/2609.06906v2) |
+| Concavity of the entropy of a Bernoulli sum | Hillion and Johnson, Theorem 1.2, specialized to three Bernoulli variables with one parameter fixed. [Paper](https://arxiv.org/abs/1503.01570) |
+
+The precise Lean interfaces are in [SubmissionCodingLiterature.lean](DMMACProof/SubmissionCodingLiterature.lean), [SubmissionConverseLiterature.lean](DMMACProof/SubmissionConverseLiterature.lean), and [SubmissionAdderOptimizer.lean](DMMACProof/SubmissionAdderOptimizer.lean).
+
