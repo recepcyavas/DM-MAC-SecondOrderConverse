@@ -14,7 +14,11 @@ run_cmd do
     `DMMAC.Literature.scalarHansonWrightMGF, `DMMAC.Literature.vanHandelComparison,
     `DMMAC.Literature.huaDensityCoupling, `DMMAC.Literature.caffarelliTransport,
     `DMMAC.Literature.gaussianLipschitzConcentration, `DMMAC.Literature.chenCumulants,
-    `DMMAC.Literature.hillionJohnsonThree]
+    `DMMAC.Literature.hillionJohnsonThree,
+    `DMMAC.Literature.mityaginOn, `DMMAC.Literature.mityaginRegularPartial,
+    `DMMAC.Literature.measurableMaximumCompact, `DMMAC.Literature.kroneckerRank,
+    `DMMAC.Literature.hornCanonical, `DMMAC.Literature.deTeranDopico,
+    `DMMAC.Literature.parametricRegularValue, `DMMAC.Literature.hardtBoxProjection]
   let mut count : Nat := 0
   let mut modules : NameSet := {}
   let mut seen : NameSet := {}
@@ -51,4 +55,6 @@ run_cmd do
 #print axioms DMMAC.AsymmetricExample.strict_for_every_error
 #print axioms DMMAC.Submission.CellIntegral.lemmaTwelve
 #print axioms DMMAC.Submission.generalizedAdder_fixedFloor_bounds
+#print axioms DMMAC.Genericity.sharpAlphabet
+#print axioms DMMAC.Genericity.paperRemark
 

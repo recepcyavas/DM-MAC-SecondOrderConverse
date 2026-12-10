@@ -45,6 +45,27 @@ For Section V, the fixed-floor reference estimates include the divergence of the
 
 To reproduce the four decimal approximations for the asymmetric example, run `python checks/asymmetric_coefficients.py` with Python 3. The script uses the Python standard library and compares two quadrature orders. [Numerical calculation](checks/asymmetric_coefficients.py)
 
+## Lebesgue-almost-everywhere result after Theorem 2
+
+For each fixed weight $0<\alpha\leq 1$, suppose $|\mathcal Y|\geq |\mathcal X_1|+|\mathcal X_2|-1$. Outside a Lebesgue-null set of channel matrices, every maximizing product input that gives both users positive corner rates is the unique maximizer. The channel is strictly positive and satisfies the information-gap, stacked-rank, and two-use identifiability conditions of Theorem 2. Lebesgue measure is taken in the free coordinates of the stochastic rows. The exceptional set may depend on the weight and is chosen before the input distribution or its support.
+
+The declaration `DMMAC.Genericity.paperRemark` states the manuscript remark. `DMMAC.Genericity.sharpAlphabet` proves the theorem from the separate sharp-alphabet note, and `below_threshold_rank_impossible` proves necessity of the alphabet threshold for the stacked rank. The proof covers boundary input distributions. [Lean statements and proof](DMMACProof/SubmissionAlphabetThreshold.lean)
+
+| Component | Lean source |
+| --- | --- |
+| Uniqueness of the channel-dependent optimizer | [SubmissionGenericUniqueness.lean](DMMACProof/SubmissionGenericUniqueness.lean) |
+| One-use rank, including unused input symbols | [SubmissionGenericOneUse.lean](DMMACProof/SubmissionGenericOneUse.lean) |
+| Two binary inputs and three outputs | [SubmissionBinaryRank.lean](DMMACProof/SubmissionBinaryRank.lean) |
+| Two-use recovery and the dimension estimate | [SubmissionTwoUseGenericity.lean](DMMACProof/SubmissionTwoUseGenericity.lean) and [SubmissionIncidenceAssembly.lean](DMMACProof/SubmissionIncidenceAssembly.lean) |
+
+To compile the almost-everywhere theorem and all its dependencies, run
+
+```sh
+lake build +DMMACProof.SubmissionAlphabetThreshold
+```
+
+The full source set passed the Windows build and axiom audit for **5,407 declarations in 398 modules**. The audit prints the literature assumptions for both `sharpAlphabet` and `paperRemark`. The verification record distinguishes this full-source check from the earlier 318-module release checks. [Verification record](verification/RESULTS.md) · [Axiom inventory](verification/axioms.txt)
+
 ## Dependencies
 
 | Component | Pinned version | Role |

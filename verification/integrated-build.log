@@ -1,0 +1,2341 @@
+⚠ [18686/18696] Replayed DMMACProof.OutputNoiseVariance
+warning: DMMACProof/OutputNoiseVariance.lean:48:43: Variable name `h'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/OutputNoiseVariance.lean:63:4: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/OutputNoiseVariance.lean:69:6: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18690/18696] Replayed DMMACProof.ChannelQuadraticPullback
+warning: DMMACProof/ChannelQuadraticPullback.lean:21:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.ChannelQuadraticPullback.0.DMMAC.rowImage_apply`:
+  [Fintype Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/ChannelQuadraticPullback.lean:26:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.ChannelQuadraticPullback.0.DMMAC.rowMatrix_transpose_apply`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/ChannelQuadraticPullback.lean:101:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.ChannelQuadraticPullback.0.DMMAC.centeredChannelRows_affine`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18698/18706] Replayed DMMACProof.PartBOutputCorrelation
+warning: DMMACProof/PartBOutputCorrelation.lean:20:38: Variable name `hKD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hKD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18700/18710] Replayed DMMACProof.CompactNormalizedInverse
+warning: DMMACProof/CompactNormalizedInverse.lean:18:13: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18704/18710] Replayed DMMACProof.TwoUseRecovery
+warning: DMMACProof/TwoUseRecovery.lean:72:20: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18708/18716] Replayed DMMACProof.CellBadPositions
+warning: DMMACProof/CellBadPositions.lean:47:0: automatically included section variable(s) unused in theorem `DMMAC.cellBadPositions_bound`:
+  [Fintype Y]
+  [Nonempty X₁]
+  [Nonempty X₂]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [Nonempty X₁] [Nonempty X₂] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18710/18726] Replayed DMMACProof.InputPairCovariance
+warning: DMMACProof/InputPairCovariance.lean:25:24: This simp argument is unused:
+  pairSecond
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairFirst, InfoTheory.dist]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/InputPairCovariance.lean:29:35: This simp argument is unused:
+  InfoTheory.dist
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/InputPairCovariance.lean:34:13: This simp argument is unused:
+  pairFirst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairSecond, InfoTheory.dist]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/InputPairCovariance.lean:38:35: This simp argument is unused:
+  InfoTheory.dist
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18712/18726] Replayed DMMACProof.CovarianceColumnEnergy
+warning: DMMACProof/CovarianceColumnEnergy.lean:51:75: This simp argument is unused:
+  expect_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finiteCovariance, Matrix.of_apply, sub_mul, mul_sub, expect_sub, expect_const_mul, expect_const hp,
+    mul_comm (V _ _) (expect p _)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18722/18734] Replayed DMMACProof.CellInputEnergy
+warning: DMMACProof/CellInputEnergy.lean:84:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/CellInputEnergy.lean:84:20: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ℹ [18724/18734] Replayed DMMACProof.ConditionalCharacteristic
+info: DMMACProof/ConditionalCharacteristic.lean:67:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [18728/18738] Replayed DMMACProof.TableVariance
+warning: DMMACProof/TableVariance.lean:19:27: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [PiLp.inner_apply, RCLike.inner_apply, conj_trivial, Fintype.sum_prod_type, centeredIndicatorStack,
+    sub_mul, sum_sub_distrib, ite_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18736/18746] Replayed DMMACProof.NoiseCharacteristic
+warning: DMMACProof/NoiseCharacteristic.lean:39:28: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sum_range_succ, Nat.factorial, Finset.sum_range_zero, Nat.reduceMul, Nat.cast_one, pow_zero,
+    pow_one, div_one, zero_add, Complex.ofReal_sub, Complex.ofReal_div, Complex.ofReal_one, Complex.ofReal_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/NoiseCharacteristic.lean:39:78: This simp argument is unused:
+  Nat.reduceMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sum_range_succ, Nat.reduceAdd, Nat.factorial, Finset.sum_range_zero, Nat.cast_one, pow_zero,
+    pow_one, div_one, zero_add, Complex.ofReal_sub, Complex.ofReal_div, Complex.ofReal_one, Complex.ofReal_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/NoiseCharacteristic.lean:55:72: This simp argument is unused:
+  sum_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.ofReal_sum, Complex.ofReal_mul, Complex.ofReal_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/NoiseCharacteristic.lean:88:44: This simp argument is unused:
+  norm_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.norm_real, Real.norm_eq_abs, abs_of_nonneg hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/NoiseCharacteristic.lean:90:30: This simp argument is unused:
+  Nat.reduceAdd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sum_range_succ, Nat.factorial, Nat.reduceMul, Nat.cast_one, Finset.sum_range_zero, pow_zero,
+    pow_one, div_one, zero_add] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/NoiseCharacteristic.lean:90:58: This simp argument is unused:
+  Nat.reduceMul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sum_range_succ, Nat.reduceAdd, Nat.factorial, Nat.cast_one, Finset.sum_range_zero, pow_zero,
+    pow_one, div_one, zero_add] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/NoiseCharacteristic.lean:102:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/NoiseCharacteristic.lean:102:31: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18738/18746] Replayed DMMACProof.CharacteristicTaylor
+warning: DMMACProof\CharacteristicTaylor.lean: imports `Mathlib.Analysis.Calculus.Taylor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/CharacteristicTaylor.lean:59:10: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [norm_pow, Complex.norm_real, Real.norm_eq_abs, ha, cf, Complex.norm_exp, Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18739/18746] Ran DMMACProof.CharacteristicTaylor:irArts
+warning: DMMACProof\CharacteristicTaylor.lean: imports `Mathlib.Analysis.Calculus.Taylor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18740/18748] Replayed DMMACProof.CharacteristicFromMoments
+warning: DMMACProof/CharacteristicFromMoments.lean:17:51: This simp argument is unused:
+  mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.ofReal_mul, Complex.ofReal_pow, sum_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18744/18754] Replayed DMMACProof.PartitionProjectionVariance
+warning: DMMACProof/PartitionProjectionVariance.lean:14:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.PartitionProjectionVariance.0.DMMAC.cell_inner_mean`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18748/18758] Replayed DMMACProof.GaussianFormalSeries
+warning: DMMACProof\GaussianFormalSeries.lean: imports `Mathlib.RingTheory.PowerSeries.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\GaussianFormalSeries.lean: imports `Mathlib.RingTheory.PowerSeries.Expand` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/GaussianFormalSeries.lean:71:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18749/18758] Ran DMMACProof.GaussianFormalSeries:irArts
+warning: DMMACProof\GaussianFormalSeries.lean: imports `Mathlib.RingTheory.PowerSeries.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\GaussianFormalSeries.lean: imports `Mathlib.RingTheory.PowerSeries.Expand` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18764/18774] Replayed DMMACProof.PartCReference
+warning: DMMACProof/PartCReference.lean:64:0: automatically included section variable(s) unused in theorem `DMMAC.cellInput₁_isPMF`:
+  [Fintype X₂]
+  [Fintype Y]
+  [Nonempty X₁]
+  [Nonempty X₂]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X₂] [Fintype Y] [Nonempty X₁] [Nonempty X₂] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/PartCReference.lean:68:0: automatically included section variable(s) unused in theorem `DMMAC.cellInput₂_isPMF`:
+  [Fintype X₁]
+  [Fintype Y]
+  [Nonempty X₁]
+  [Nonempty X₂]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X₁] [Fintype Y] [Nonempty X₁] [Nonempty X₂] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18766/18774] Replayed DMMACProof.PartCReferenceShift
+warning: DMMACProof/PartCReferenceShift.lean:112:0: automatically included section variable(s) unused in theorem `DMMAC.cellShiftSize_nonneg`:
+  [Fintype Y]
+  [Nonempty X₁]
+  [Nonempty X₂]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [Nonempty X₁] [Nonempty X₂] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/PartCReferenceShift.lean:127:0: automatically included section variable(s) unused in theorem `DMMAC.cellShiftSize_energy`:
+  [Fintype Y]
+  [Nonempty X₁]
+  [Nonempty X₂]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [Nonempty X₁] [Nonempty X₂] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18772/18784] Replayed DMMACProof.PartCReferenceLemma
+warning: DMMACProof/PartCReferenceLemma.lean:78:5: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18776/18788] Replayed DMMACProof.PartCCellSelection
+warning: DMMACProof/PartCCellSelection.lean:28:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.PartCCellSelection.0.DMMAC.charFun_dist_bound`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/PartCCellSelection.lean:75:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.PartCCellSelection.0.DMMAC.mixture_charFun_tendsto`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/PartCCellSelection.lean:99:13: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18782/18800] Replayed DMMACProof.PartCTesting
+warning: DMMACProof/PartCTesting.lean:119:52: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [N₂, mul_assoc, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/PartCTesting.lean:139:30: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/PartCTesting.lean:139:26: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/PartCTesting.lean:139:30: Unused tactic linter: `norm_num` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18788/18800] Replayed DMMACProof.PartCCellSelectionFinish
+warning: DMMACProof/PartCCellSelectionFinish.lean:29:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/PartCCellSelectionFinish.lean:29:38: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18790/18800] Replayed DMMACProof.PartCTestingGaussian
+warning: DMMACProof\PartCTestingGaussian.lean: imports `Mathlib.MeasureTheory.Measure.Portmanteau` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18791/18800] Ran DMMACProof.PartCTestingGaussian:irArts
+warning: DMMACProof\PartCTestingGaussian.lean: imports `Mathlib.MeasureTheory.Measure.Portmanteau` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18796/18812] Replayed DMMACProof.BilinearGaussianCoupling
+warning: DMMACProof\BilinearGaussianCoupling.lean: imports `Mathlib.Probability.Distributions.Gaussian.Multivariate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\BilinearGaussianCoupling.lean: imports `Mathlib.Probability.Moments.SubGaussian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/BilinearGaussianCoupling.lean:93:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/BilinearGaussianCoupling.lean:97:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18797/18812] Ran DMMACProof.BilinearGaussianCoupling:irArts
+warning: DMMACProof\BilinearGaussianCoupling.lean: imports `Mathlib.Probability.Distributions.Gaussian.Multivariate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\BilinearGaussianCoupling.lean: imports `Mathlib.Probability.Moments.SubGaussian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18798/18812] Replayed DMMACProof.PartCFinal
+warning: DMMACProof/PartCFinal.lean:65:17: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18804/18818] Replayed DMMACProof.BilinearGaussianCouplingMoments
+warning: DMMACProof\BilinearGaussianCouplingMoments.lean: imports `Mathlib.Probability.Moments.MGFAnalytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/BilinearGaussianCouplingMoments.lean:149:13: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18805/18818] Ran DMMACProof.BilinearGaussianCouplingMoments:irArts
+warning: DMMACProof\BilinearGaussianCouplingMoments.lean: imports `Mathlib.Probability.Moments.MGFAnalytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18806/18818] Replayed DMMACProof.BilinearGaussianCouplingCumulants
+warning: DMMACProof/BilinearGaussianCouplingCumulants.lean:169:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/BilinearGaussianCouplingCumulants.lean:170:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [18808/18818] Replayed DMMACProof.CompensatedDerivativeRecurrence
+warning: DMMACProof\CompensatedDerivativeRecurrence.lean: imports `Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\CompensatedDerivativeRecurrence.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18809/18818] Ran DMMACProof.CompensatedDerivativeRecurrence:irArts
+warning: DMMACProof\CompensatedDerivativeRecurrence.lean: imports `Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\CompensatedDerivativeRecurrence.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18810/18818] Replayed DMMACProof.GaussianFactorDerivatives
+warning: DMMACProof/GaussianFactorDerivatives.lean:23:15: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/GaussianFactorDerivatives.lean:23:19: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/GaussianFactorDerivatives.lean:23:19: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/GaussianFactorDerivatives.lean:56:4: Unused tactic linter: `norm_num` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18812/18826] Replayed DMMACProof.BilinearGaussianCouplingCovariance
+warning: DMMACProof/BilinearGaussianCouplingCovariance.lean:21:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/BilinearGaussianCouplingCovariance.lean:45:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/BilinearGaussianCouplingCovariance.lean:57:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/BilinearGaussianCouplingCovariance.lean:72:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/BilinearGaussianCouplingCovariance.lean:176:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/BilinearGaussianCouplingCovariance.lean:193:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/BilinearGaussianCouplingCovariance.lean:194:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [18814/18826] Replayed DMMACProof.GaussianQuadraticVariance
+warning: DMMACProof\GaussianQuadraticVariance.lean: imports `Mathlib.Probability.Distributions.Gaussian.Multivariate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18815/18826] Ran DMMACProof.GaussianQuadraticVariance:irArts
+warning: DMMACProof\GaussianQuadraticVariance.lean: imports `Mathlib.Probability.Distributions.Gaussian.Multivariate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18816/18828] Replayed DMMACProof.BilinearGaussianCouplingTrace
+warning: DMMACProof\BilinearGaussianCouplingTrace.lean: imports `Mathlib.Probability.Distributions.Gaussian.Fernique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/BilinearGaussianCouplingTrace.lean:33:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/BilinearGaussianCouplingTrace.lean:33:21: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/BilinearGaussianCouplingTrace.lean:86:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/BilinearGaussianCouplingTrace.lean:93:8: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [18817/18828] Ran DMMACProof.BilinearGaussianCouplingTrace:irArts
+warning: DMMACProof\BilinearGaussianCouplingTrace.lean: imports `Mathlib.Probability.Distributions.Gaussian.Fernique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [18820/18834] Replayed DMMACProof.InteractionOffDiagonal
+info: DMMACProof/InteractionOffDiagonal.lean:65:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [18823/18834] Replayed DMMACProof.PartBInteractionVarianceDiagonal
+warning: DMMACProof/PartBInteractionVarianceDiagonal.lean:144:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/PartBInteractionVarianceDiagonal.lean:146:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: DMMACProof/PartBInteractionVarianceDiagonal.lean:150:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: DMMACProof/PartBInteractionVarianceDiagonal.lean:167:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18826/18842] Replayed DMMACProof.PartBInteractionVarianceAverage
+warning: DMMACProof/PartBInteractionVarianceAverage.lean:98:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.PartBInteractionVarianceAverage.0.DMMAC.expect_retained_tag`:
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18838/18846] Replayed DMMACProof.PartBNoiseVarianceLimit
+warning: DMMACProof/PartBNoiseVarianceLimit.lean:121:0: automatically included section variable(s) unused in theorem `DMMAC.badPositions_ratio_tendsto_of_isBigO`:
+  [Nonempty X₁]
+  [Nonempty X₂]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty X₁] [Nonempty X₂] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18844/18856] Replayed DMMACProof.GaussianCompensatedExponent
+warning: DMMACProof/GaussianCompensatedExponent.lean:19:0: automatically included section variable(s) unused in theorem `DMMAC.gaussianCompensatedExponent_analytic`:
+  [Fintype N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/GaussianCompensatedExponent.lean:28:0: automatically included section variable(s) unused in theorem `DMMAC.gaussianCompensatedExponent_zero`:
+  [Fintype N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/GaussianCompensatedExponent.lean:61:46: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/GaussianCompensatedExponent.lean:61:42: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/GaussianCompensatedExponent.lean:61:46: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/GaussianCompensatedExponent.lean:63:0: automatically included section variable(s) unused in theorem `DMMAC.gaussianCompensatedExponent_derivatives`:
+  [Fintype N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/GaussianCompensatedExponent.lean:90:12: This simp argument is unused:
+  s
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18848/18858] Replayed DMMACProof.WeightedMomentRates
+warning: DMMACProof/WeightedMomentRates.lean:61:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/WeightedMomentRates.lean:61:18: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/WeightedMomentRates.lean:76:28: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/WeightedMomentRates.lean:129:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [expect_const (hp n)]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [18849/18864] Replayed DMMACProof.CompensatedExponentialStability
+warning: DMMACProof/CompensatedExponentialStability.lean:16:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [InfoTheory.expect, zero_pow hk.ne']
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [18852/18864] Replayed DMMACProof.CompensatedCovarianceMean
+warning: DMMACProof/CompensatedCovarianceMean.lean:18:0: automatically included section variable(s) unused in theorem `DMMAC.compensated_covariance_mean`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18854/18872] Replayed DMMACProof.CompensatedDerivativeLimit
+warning: DMMACProof/CompensatedDerivativeLimit.lean:23:47: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [g, iteratedDeriv_mul_const_field]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/CompensatedDerivativeLimit.lean:54:13: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/CompensatedDerivativeLimit.lean:54:22: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/CompensatedDerivativeLimit.lean:67:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/CompensatedDerivativeLimit.lean:67:13: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/CompensatedDerivativeLimit.lean:67:17: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18856/18872] Replayed DMMACProof.BilinearLimitFromCoupling
+warning: DMMACProof/BilinearLimitFromCoupling.lean:44:19: This simp argument is unused:
+  hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hk', ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/BilinearLimitFromCoupling.lean:57:8: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [F, G, iteratedDeriv_zero, gaussianCompensatedExponent_zero _ (hpos _), mul_zero,
+    zero_pow two_ne_zero, sub_zero, sub_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/BilinearLimitFromCoupling.lean:57:47: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [F, G, iteratedDeriv_zero, gaussianCompensatedExponent_zero _ (hpos _), zero_mul, mul_zero,
+    zero_pow two_ne_zero, sub_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/BilinearLimitFromCoupling.lean:64:19: This simp argument is unused:
+  hk1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hk2, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18861/18872] Replayed DMMACProof.BilinearMomentRates
+warning: DMMACProof/BilinearMomentRates.lean:26:35: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/BilinearMomentRates.lean:27:46: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18864/18878] Replayed DMMACProof.BilinearCompensatedVariance
+warning: DMMACProof/BilinearCompensatedVariance.lean:72:13: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18874/18886] Replayed DMMACProof.GaussianPartBCompletion
+warning: DMMACProof/GaussianPartBCompletion.lean:26:62: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [PiLp.inner_apply, RCLike.inner_apply, conj_trivial, cellInteractionRaw]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18876/18886] Replayed DMMACProof.CellBilinearMoments
+warning: DMMACProof/CellBilinearMoments.lean:15:0: automatically included section variable(s) unused in theorem `DMMAC.uniform_cell_subtype_positive`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/CellBilinearMoments.lean:23:0: automatically included section variable(s) unused in theorem `DMMAC.expect_uniform_cell_subtype`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/CellBilinearMoments.lean:26:31: This simp argument is unused:
+  one_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fintype.card_coe, div_eq_mul_inv, one_mul, ← sum_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18880/18892] Replayed DMMACProof.MACBilinearMatrix
+warning: DMMACProof/MACBilinearMatrix.lean:17:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.MACBilinearMatrix.0.DMMAC.timeDiagonalMatrix_apply_image`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/MACBilinearMatrix.lean:23:68: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/MACBilinearMatrix.lean:106:2: Unused tactic linter: `change _ = _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18886/18898] Replayed DMMACProof.FiniteSubgaussianVariance
+warning: DMMACProof/FiniteSubgaussianVariance.lean:18:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/FiniteSubgaussianVariance.lean:19:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/FiniteSubgaussianVariance.lean:24:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [18894/18902] Replayed DMMACProof.DependentMAC
+warning: DMMACProof/DependentMAC.lean:40:36: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/DependentMAC.lean:40:58: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/DependentMAC.lean:40:54: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/DependentMAC.lean:40:58: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/DependentMAC.lean:73:37: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [outputLaw_eq_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [18900/18914] Replayed DMMACProof.SumDispersionVariance
+info: DMMACProof/SumDispersionVariance.lean:66:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+⚠ [18904/18916] Replayed DMMACProof.DependentPairLaws
+warning: DMMACProof/DependentPairLaws.lean:22:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/DependentPairLaws.lean:22:58: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/DependentPairLaws.lean:36:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/DependentPairLaws.lean:36:63: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18907/18922] Replayed DMMACProof.DependentMACMoments
+warning: DMMACProof/DependentMACMoments.lean:43:49: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dependentMean, dependentD_eq_log, expect, dependentMAC_sum_density]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/DependentMACMoments.lean:57:49: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dependentMean, dependentD_eq_log, expect, dependentMAC_sum_density, dependentNoise, hlog]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/DependentMACMoments.lean:81:56: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dependentMAC_conditional_variance]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/DependentMACMoments.lean:81:74: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/DependentMACMoments.lean:81:74: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/DependentMACMoments.lean:86:48: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [variance, expect, Fintype.sum_prod_type, prodDist, dependentMean, dependentInteraction]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/DependentMACMoments.lean:87:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/DependentMACMoments.lean:87:26: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/DependentMACMoments.lean:98:30: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expect, dependentMean]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/DependentMACMoments.lean:102:30: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expect, dependentMean]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/DependentMACMoments.lean:125:37: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expect, Fintype.sum_prod_type, prodDist]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/DependentMACMoments.lean:125:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/DependentMACMoments.lean:125:64: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18910/18922] Replayed DMMACProof.DependentMACLimits
+warning: DMMACProof\DependentMACLimits.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18913/18926] Ran DMMACProof.DependentMACLimits:irArts
+warning: DMMACProof\DependentMACLimits.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18914/18926] Replayed DMMACProof.PairedCodes
+warning: DMMACProof/PairedCodes.lean:71:8: automatically included section variable(s) unused in theorem `DMMAC.Code.unpair_pair`:
+  [Fintype X₁]
+  [Fintype X₂]
+  [Fintype Y]
+  [Nonempty X₁]
+  [Nonempty X₂]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X₁] [Fintype X₂] [Fintype Y] [Nonempty X₁] [Nonempty X₂] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/PairedCodes.lean:75:8: automatically included section variable(s) unused in theorem `DMMAC.Code.pair_unpair`:
+  [Fintype X₁]
+  [Fintype X₂]
+  [Fintype Y]
+  [Nonempty X₁]
+  [Nonempty X₂]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X₁] [Fintype X₂] [Fintype Y] [Nonempty X₁] [Nonempty X₂] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18916/18926] Replayed DMMACProof.DependentPairMoments
+warning: DMMACProof/DependentPairMoments.lean:14:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/DependentPairMoments.lean:14:42: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/DependentPairMoments.lean:25:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/DependentPairMoments.lean:25:40: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/DependentPairMoments.lean:35:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/DependentPairMoments.lean:35:63: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/DependentPairMoments.lean:50:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/DependentPairMoments.lean:50:72: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18927/18936] Replayed DMMACProof.DependentPairGap
+warning: DMMACProof\DependentPairGap.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\DependentPairGap.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18928/18936] Ran DMMACProof.DependentPairGap:irArts
+warning: DMMACProof\DependentPairGap.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\DependentPairGap.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18934/18948] Replayed DMMACProof.DependentSection
+warning: DMMACProof/DependentSection.lean:21:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/DependentSection.lean:21:55: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18935/18948] Replayed DMMACProof.GeneralizedAdder
+warning: DMMACProof\GeneralizedAdder.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18936/18948] Ran DMMACProof.GeneralizedAdder:irArts
+warning: DMMACProof\GeneralizedAdder.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18940/18954] Replayed DMMACProof.AdderExampleChannels
+warning: DMMACProof/AdderExampleChannels.lean:23:83: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderExampleChannels.lean:23:83: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18950/18962] Replayed DMMACProof.AdderExampleCapacity
+warning: DMMACProof/AdderExampleCapacity.lean:150:11: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderExampleCapacity.lean:150:11: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18956/18968] Replayed DMMACProof.AdderTriplePartition
+warning: DMMACProof/AdderTriplePartition.lean:20:56: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: DMMACProof/AdderTriplePartition.lean:35:61: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [18960/18968] Replayed DMMACProof.AdderCorrelationAlgebra
+warning: DMMACProof/AdderCorrelationAlgebra.lean:91:0: automatically included section variable(s) unused in theorem `DMMAC.adder_abs_cov_products_sq_le`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18962/18968] Replayed DMMACProof.SupportedOutputTensorization
+warning: DMMACProof/SupportedOutputTensorization.lean:47:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SupportedOutputTensorization.0.DMMAC.reference_at_supported_outcome`:
+  [Fintype Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SupportedOutputTensorization.lean:64:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/SupportedOutputTensorization.lean:68:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [18964/18972] Replayed DMMACProof.AdderInputEnergy
+warning: DMMACProof/AdderInputEnergy.lean:23:36: This simp argument is unused:
+  sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowShift, mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/AdderInputEnergy.lean:35:14: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hg, binaryValue, huf, hq']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/AdderInputEnergy.lean:35:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderInputEnergy.lean:35:55: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18966/18972] Replayed DMMACProof.AdderCodebookMean
+warning: DMMACProof/AdderCodebookMean.lean:85:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderCodebookMean.lean:103:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderCodebookMean.lean:85:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderCodebookMean.lean:103:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18968/18992] Replayed DMMACProof.ReferenceSmoothing
+warning: DMMACProof/ReferenceSmoothing.lean:39:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/ReferenceSmoothing.lean:39:13: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/ReferenceSmoothing.lean:39:17: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/ReferenceSmoothing.lean:46:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/ReferenceSmoothing.lean:46:51: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/ReferenceSmoothing.lean:113:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/ReferenceSmoothing.lean:113:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18970/18992] Replayed DMMACProof.SmoothProductDivergence
+warning: DMMACProof/SmoothProductDivergence.lean:80:39: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/SmoothProductDivergence.lean:80:35: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/SmoothProductDivergence.lean:80:39: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18972/18992] Replayed DMMACProof.MACSmoothedInformation
+warning: DMMACProof/MACSmoothedInformation.lean:107:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/MACSmoothedInformation.lean:107:26: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18976/18996] Replayed DMMACProof.SmoothedRetainedReferences
+warning: DMMACProof/SmoothedRetainedReferences.lean:55:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/SmoothedRetainedReferences.lean:55:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/SmoothedRetainedReferences.lean:92:36: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/SmoothedRetainedReferences.lean:92:32: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/SmoothedRetainedReferences.lean:92:36: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18978/18996] Replayed DMMACProof.SmoothedSuccessDensity
+warning: DMMACProof/SmoothedSuccessDensity.lean:48:53: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/SmoothedSuccessDensity.lean:106:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18986/19006] Replayed DMMACProof.CubicOutputPartition
+warning: DMMACProof/CubicOutputPartition.lean:61:0: automatically included section variable(s) unused in theorem `DMMAC.prodPMF_splitThreeWords`:
+  [Fintype Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18992/19012] Replayed DMMACProof.CubicRowProjection
+warning: DMMACProof/CubicRowProjection.lean:17:0: automatically included section variable(s) unused in theorem `DMMAC.cubicSymmetricRows_symm`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18996/19012] Replayed DMMACProof.SmoothedPartitionRates
+warning: DMMACProof/SmoothedPartitionRates.lean:39:21: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/SmoothedPartitionRates.lean:44:46: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/SmoothedPartitionRates.lean:39:17: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/SmoothedPartitionRates.lean:39:21: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/SmoothedPartitionRates.lean:44:42: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/SmoothedPartitionRates.lean:44:46: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19001/19016] Replayed DMMACProof.CubicVarianceAssembly
+warning: DMMACProof/CubicVarianceAssembly.lean:38:0: automatically included section variable(s) unused in theorem `DMMAC.cubicReadout_side_secondMoment`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19004/19020] Replayed DMMACProof.CubicColoredReadout
+warning: DMMACProof/CubicColoredReadout.lean:55:0: automatically included section variable(s) unused in theorem `DMMAC.cubicColoredReadout_eq_triple`:
+  [Fintype Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19005/19020] Replayed DMMACProof.CubicFourthMoment
+warning: DMMACProof\CubicFourthMoment.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Series` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19010/19022] Ran DMMACProof.CubicFourthMoment:irArts
+warning: DMMACProof\CubicFourthMoment.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Series` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19012/19024] Replayed DMMACProof.CubicSideMoments
+warning: DMMACProof/CubicSideMoments.lean:19:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/CubicSideMoments.lean:20:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/CubicSideMoments.lean:24:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [19013/19024] Replayed DMMACProof.BinaryInteractionCovariance
+warning: DMMACProof/BinaryInteractionCovariance.lean:37:44: This simp argument is unused:
+  hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [binaryValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/BinaryInteractionCovariance.lean:60:61: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: DMMACProof/BinaryInteractionCovariance.lean:60:69: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: DMMACProof/BinaryInteractionCovariance.lean:60:61: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: DMMACProof/BinaryInteractionCovariance.lean:60:69: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: DMMACProof/BinaryInteractionCovariance.lean:84:79: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [interactionPairTerm, binaryInteractionCoefficient, Fintype.sum_prod_type, binaryIndicatorDirection]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/BinaryInteractionCovariance.lean:85:30: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/BinaryInteractionCovariance.lean:85:30: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19014/19024] Replayed DMMACProof.CubicRestrictedRows
+warning: DMMACProof/CubicRestrictedRows.lean:17:0: automatically included section variable(s) unused in theorem `DMMAC.cubicRestrictedRows_disjoint`:
+  [Fintype T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype T] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/CubicRestrictedRows.lean:22:12: This simp argument is unused:
+  h.1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, h.2, hl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/CubicRestrictedRows.lean:22:16: This simp argument is unused:
+  h.2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, h.1, hl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [19018/19024] Replayed DMMACProof.AdderObservationMoments
+warning: DMMACProof/AdderObservationMoments.lean:19:56: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: DMMACProof/AdderObservationMoments.lean:37:62: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: DMMACProof/AdderObservationMoments.lean:11:0: automatically included section variable(s) unused in theorem `DMMAC.expect_prodPMF_three_coordinates`:
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19020/19028] Replayed DMMACProof.AdderCorrelationAbsorption
+warning: DMMACProof/AdderCorrelationAbsorption.lean:33:19: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/AdderCorrelationAbsorption.lean:30:45: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderCorrelationAbsorption.lean:30:45: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderCorrelationAbsorption.lean:33:15: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderCorrelationAbsorption.lean:33:19: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19021/19036] Replayed DMMACProof.BinaryCellMoments
+warning: DMMACProof/BinaryCellMoments.lean:60:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.BinaryCellMoments.0.DMMAC.binaryLiftVector_inner`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/BinaryCellMoments.lean:78:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.BinaryCellMoments.0.DMMAC.binaryLiftMatrix_quad`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19032/19046] Replayed DMMACProof.SmoothedDensityComparison
+warning: DMMACProof/SmoothedDensityComparison.lean:13:2: Unused tactic linter: `change |p a - q a| ^ 2 ≤ (Real.sqrt (∑ x, (p x - q x) ^ 2)) ^ 2` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19037/19046] Replayed DMMACProof.SmoothedRectangleDensity
+warning: DMMACProof/SmoothedRectangleDensity.lean:90:50: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/SmoothedRectangleDensity.lean:200:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/SmoothedRectangleDensity.lean:219:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: DMMACProof/SmoothedRectangleDensity.lean:141:50: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/SmoothedRectangleDensity.lean:180:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/SmoothedRectangleDensity.lean:180:26: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19040/19046] Replayed DMMACProof.RetainedProductSums
+warning: DMMACProof/RetainedProductSums.lean:34:19: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/RetainedProductSums.lean:34:15: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/RetainedProductSums.lean:34:19: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19042/19054] Replayed DMMACProof.AdderConverseReduction
+warning: DMMACProof/AdderConverseReduction.lean:95:47: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/AdderConverseReduction.lean:95:43: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderConverseReduction.lean:95:47: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19044/19054] Replayed DMMACProof.AdderCellPairEnergy
+warning: DMMACProof/AdderCellPairEnergy.lean:232:9: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19046/19056] Replayed DMMACProof.AdderSideMoments
+warning: DMMACProof/AdderSideMoments.lean:18:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.AdderSideMoments.0.DMMAC.expect_prodPMF_coordinate`:
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: DMMACProof/AdderSideMoments.lean:95:24: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: DMMACProof/AdderSideMoments.lean:95:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderSideMoments.lean:95:20: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19048/19056] Replayed DMMACProof.AdderCubicCellVariance
+warning: DMMACProof/AdderCubicCellVariance.lean:44:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.AdderCubicCellVariance.0.DMMAC.expect_product_row_sum`:
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/AdderCubicCellVariance.lean:91:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.AdderCubicCellVariance.0.DMMAC.abs_expect_bounded`:
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/AdderCubicCellVariance.lean:153:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/AdderCubicCellVariance.lean:154:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: DMMACProof/AdderCubicCellVariance.lean:155:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [19050/19064] Replayed DMMACProof.AdderCellSideBounds
+warning: DMMACProof/AdderCellSideBounds.lean:25:32: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [PiLp.inner_apply, RCLike.inner_apply, conj_trivial, adderInputLinear, binaryCellVector,
+    binaryCenteredCellWord, v]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/AdderCellSideBounds.lean:31:86: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/AdderCellSideBounds.lean:31:82: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderCellSideBounds.lean:31:86: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19060/19074] Replayed DMMACProof.AdderCubicMean
+warning: DMMACProof/AdderCubicMean.lean:79:47: This simp argument is unused:
+  sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [expect, outputLaw_eq_sum, mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/AdderCubicMean.lean:98:8: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [binaryValue, hp, hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/AdderCubicMean.lean:98:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderCubicMean.lean:98:44: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19062/19074] Replayed DMMACProof.AdderCubicMomentsActual
+warning: DMMACProof/AdderCubicMomentsActual.lean:27:13: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19064/19074] Replayed DMMACProof.AdderCubicMeanLower
+warning: DMMACProof/AdderCubicMeanLower.lean:75:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [19070/19084] Replayed DMMACProof.AdderCubicMeanBound
+warning: DMMACProof/AdderCubicMeanBound.lean:81:83: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderCubicMeanBound.lean:81:83: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19074/19088] Replayed DMMACProof.AdderCubicEnvelope
+warning: DMMACProof/AdderCubicEnvelope.lean:22:49: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/AdderCubicEnvelope.lean:25:17: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/AdderCubicEnvelope.lean:22:45: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderCubicEnvelope.lean:22:49: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderCubicEnvelope.lean:25:13: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderCubicEnvelope.lean:25:17: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderCubicEnvelope.lean:53:19: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/AdderCubicEnvelope.lean:61:15: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderCubicEnvelope.lean:53:15: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderCubicEnvelope.lean:53:19: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderCubicEnvelope.lean:61:15: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19076/19088] Replayed DMMACProof.AdderFixedInteraction
+warning: DMMACProof/AdderFixedInteraction.lean:49:106: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderFixedInteraction.lean:49:106: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderFixedInteraction.lean:104:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderFixedInteraction.lean:104:56: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderFixedInteraction.lean:134:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderFixedInteraction.lean:134:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19078/19088] Replayed DMMACProof.AdderCubicFiniteBound
+warning: DMMACProof/AdderCubicFiniteBound.lean:171:30: This simp argument is unused:
+  expect_const hqL
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [expect_add, expect_const_mul, hpull, expect_const hμ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [19084/19092] Replayed DMMACProof.AdderProductsLimit
+warning: DMMACProof/AdderProductsLimit.lean:196:15: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/AdderProductsLimit.lean:196:11: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderProductsLimit.lean:196:15: Unused tactic linter: `first
+| assumption
+| positivity
+| exact hDiv _ (by positivity)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19088/19098] Replayed DMMACProof.BinaryDensityDecomposition
+warning: DMMACProof/BinaryDensityDecomposition.lean:31:48: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expect, prodDist, Fintype.sum_prod_type, binaryValue, binaryTableCross, binaryTableFirst,
+    binaryTableSecond, binary_pmf_zero hp, binary_pmf_zero hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/BinaryDensityDecomposition.lean:39:17: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expect, binaryValue, binaryTableCross, binaryTableFirst, binary_pmf_zero hp, binary_pmf_zero hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/BinaryDensityDecomposition.lean:47:17: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [expect, binaryValue, binaryTableCross, binaryTableSecond, binary_pmf_zero hp, binary_pmf_zero hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [19090/19098] Replayed DMMACProof.AdderNoiseApproximation
+warning: DMMACProof/AdderNoiseApproximation.lean:24:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.AdderNoiseApproximation.0.DMMAC.expect_word_eval`:
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/AdderNoiseApproximation.lean:140:54: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/AdderNoiseApproximation.lean:235:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/AdderNoiseApproximation.lean:241:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: DMMACProof/AdderNoiseApproximation.lean:206:54: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/AdderNoiseApproximation.lean:295:17: Variable name `hKΦ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hKΦ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/AdderNoiseApproximation.lean:368:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderNoiseApproximation.lean:368:31: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19094/19100] Replayed DMMACProof.AdderDependentExample
+warning: DMMACProof/AdderDependentExample.lean:20:44: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/AdderDependentExample.lean:20:40: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderDependentExample.lean:20:44: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19096/19100] Replayed DMMACProof.AdderLinearApproximation
+warning: DMMACProof/AdderLinearApproximation.lean:53:28: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/AdderLinearApproximation.lean:109:28: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [binaryValue, expect, Fintype.sum_bool, binaryU_oneMinus hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/AdderLinearApproximation.lean:109:49: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, binaryValue, expect, binaryU_oneMinus hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/AdderLinearApproximation.lean:380:17: Variable name `hKΦ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hKΦ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19098/19100] Replayed DMMACProof.BinaryInteractionApproximationBounds
+warning: DMMACProof/BinaryInteractionApproximationBounds.lean:48:0: automatically included section variable(s) unused in theorem `DMMAC.binaryCellBilinear_sub`:
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/BinaryInteractionApproximationBounds.lean:57:23: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/BinaryInteractionApproximationBounds.lean:142:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/BinaryInteractionApproximationBounds.lean:142:54: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: DMMACProof/BinaryInteractionApproximationBounds.lean:148:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: DMMACProof/BinaryInteractionApproximationBounds.lean:149:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: DMMACProof/BinaryInteractionApproximationBounds.lean:142:17: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [R, binaryCellOffDiag_apply, if_true, zero_mul, abs_zero, mul_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/BinaryInteractionApproximationBounds.lean:142:62: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_pos rfl, R, binaryCellOffDiag_apply, if_true, abs_zero, mul_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [19100/19110] Replayed DMMACProof.AdderInteractionApproximation
+warning: DMMACProof/AdderInteractionApproximation.lean:134:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/AdderInteractionApproximation.lean:135:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: DMMACProof/AdderInteractionApproximation.lean:142:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/AdderInteractionApproximation.lean:107:31: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/AdderInteractionApproximation.lean:208:17: Variable name `hKΦ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hKΦ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/AdderInteractionApproximation.lean:353:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderInteractionApproximation.lean:353:19: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19102/19114] Replayed DMMACProof.AdderSmoothedLimit
+warning: DMMACProof/AdderSmoothedLimit.lean:32:84: This simp argument is unused:
+  WithLp.ofLp_toLp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [adderFixedJointVector, PiLp.inner_apply, RCLike.inner_apply, conj_trivial]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/AdderSmoothedLimit.lean:33:13: This simp argument is unused:
+  ← add_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← sum_add_distrib, div_eq_mul_inv, Finset.sum_mul]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [19104/19114] Replayed DMMACProof.AdderRACSplit
+warning: DMMACProof\AdderRACSplit.lean: imports `Mathlib.Data.Fin.Embedding` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/AdderRACSplit.lean:169:26: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/AdderRACSplit.lean:164:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.AdderRACSplit.0.DMMAC.racSplitCode_dec`:
+  [Fintype Y]
+  [Nonempty Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [Nonempty Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/AdderRACSplit.lean:213:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: DMMACProof/AdderRACSplit.lean:197:83: This simp argument is unused:
+  sum_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fintype.card_prod, Fintype.card_fin, Nat.cast_mul, Fintype.sum_prod_type]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/AdderRACSplit.lean:214:40: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderRACSplit.lean:214:40: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19105/19114] Ran DMMACProof.AdderRACSplit:irArts
+warning: DMMACProof\AdderRACSplit.lean: imports `Mathlib.Data.Fin.Embedding` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19106/19114] Replayed DMMACProof.AdderRACLimit
+warning: DMMACProof/AdderRACLimit.lean:18:58: This simp argument is unused:
+  and_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/AdderRACLimit.lean:110:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderRACLimit.lean:110:39: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/AdderRACLimit.lean:161:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/AdderRACLimit.lean:161:73: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [19107/19114] Built DMMACProof.SubmissionCodingLiterature (45s)
+⚠ [19112/19120] Replayed DMMACProof.SubmissionConverseOptimality
+warning: DMMACProof\SubmissionConverseOptimality.lean: imports `Mathlib.Analysis.Calculus.LocalExtr.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionConverseOptimality.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19113/19120] Ran DMMACProof.SubmissionConverseOptimality:irArts
+warning: DMMACProof\SubmissionConverseOptimality.lean: imports `Mathlib.Analysis.Calculus.LocalExtr.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionConverseOptimality.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19116/19122] Built DMMACProof.SubmissionCellIntegral (45s)
+warning: DMMACProof\SubmissionCellIntegral.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCellIntegral.lean: imports `Mathlib.Probability.Distributions.Gaussian.Multivariate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCellIntegral.lean: imports `Mathlib.Probability.Distributions.Gaussian.Fernique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19117/19122] Ran DMMACProof.SubmissionCellIntegral:irArts
+warning: DMMACProof\SubmissionCellIntegral.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCellIntegral.lean: imports `Mathlib.Probability.Distributions.Gaussian.Multivariate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCellIntegral.lean: imports `Mathlib.Probability.Distributions.Gaussian.Fernique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19120/19128] Built DMMACProof.SubmissionConverse (19s)
+⚠ [19122/19134] Replayed DMMACProof.SubmissionGaussianComparison
+warning: DMMACProof\SubmissionGaussianComparison.lean: imports `Mathlib.Probability.Independence.CharacteristicFunction` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19123/19134] Ran DMMACProof.SubmissionGaussianComparison:irArts
+warning: DMMACProof\SubmissionGaussianComparison.lean: imports `Mathlib.Probability.Independence.CharacteristicFunction` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19126/19138] Replayed DMMACProof.SubmissionAdderEntropy
+warning: DMMACProof\SubmissionAdderEntropy.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionAdderEntropy.lean: imports `Mathlib.Analysis.Analytic.IsolatedZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19127/19138] Ran DMMACProof.SubmissionAdderEntropy:irArts
+warning: DMMACProof\SubmissionAdderEntropy.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionAdderEntropy.lean: imports `Mathlib.Analysis.Analytic.IsolatedZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19128/19138] Built DMMACProof.SubmissionIID (40s)
+⚠ [19130/19140] Replayed DMMACProof.SubmissionAdderUniqueness
+warning: DMMACProof\SubmissionAdderUniqueness.lean: imports `Mathlib.Analysis.Analytic.IsolatedZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionAdderUniqueness.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionAdderUniqueness.lean: imports `Mathlib.Analysis.Normed.Module.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionAdderUniqueness.lean: imports `Mathlib.Topology.Order.LeftRight` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionAdderUniqueness.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19131/19140] Ran DMMACProof.SubmissionAdderUniqueness:irArts
+warning: DMMACProof\SubmissionAdderUniqueness.lean: imports `Mathlib.Analysis.Analytic.IsolatedZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionAdderUniqueness.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionAdderUniqueness.lean: imports `Mathlib.Analysis.Normed.Module.Convex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionAdderUniqueness.lean: imports `Mathlib.Topology.Order.LeftRight` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionAdderUniqueness.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19134/19140] Replayed DMMACProof.SubmissionGenericity
+warning: DMMACProof\SubmissionGenericity.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericity.lean: imports `Mathlib.Analysis.Analytic.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericity.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19137/19140] Ran DMMACProof.SubmissionGenericity:irArts
+warning: DMMACProof\SubmissionGenericity.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericity.lean: imports `Mathlib.Analysis.Analytic.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericity.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19138/19144] Built DMMACProof.SubmissionAdder (44s)
+⚠ [19140/19148] Built DMMACProof.SubmissionCongruence (41s)
+warning: DMMACProof\SubmissionCongruence.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCongruence.lean: imports `Mathlib.LinearAlgebra.Matrix.Bilinear` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCongruence.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCongruence.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19141/19148] Ran DMMACProof.SubmissionCongruence:irArts
+warning: DMMACProof\SubmissionCongruence.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCongruence.lean: imports `Mathlib.LinearAlgebra.Matrix.Bilinear` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCongruence.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCongruence.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19142/19152] Built DMMACProof.SubmissionCanonicalCharts (22s)
+warning: DMMACProof\SubmissionCanonicalCharts.lean: imports `Mathlib.Analysis.Matrix.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCanonicalCharts.lean: imports `Mathlib.Analysis.Analytic.Polynomial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCanonicalCharts.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/SubmissionCanonicalCharts.lean:97:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: DMMACProof/SubmissionCanonicalCharts.lean:128:20: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/SubmissionCanonicalCharts.lean:128:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/SubmissionCanonicalCharts.lean:160:15: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵o̵r̵a̵l̵l̵o̲f̲P̲r̲e̲d̲_̲f̲o̲r̲a̲l̲l̲
+warning: DMMACProof/SubmissionCanonicalCharts.lean:164:15: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵f̵o̵r̵a̵l̵l̵o̲f̲P̲r̲e̲d̲_̲f̲o̲r̲a̲l̲l̲
+⚠ [19143/19152] Ran DMMACProof.SubmissionCanonicalCharts:irArts
+warning: DMMACProof\SubmissionCanonicalCharts.lean: imports `Mathlib.Analysis.Matrix.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCanonicalCharts.lean: imports `Mathlib.Analysis.Analytic.Polynomial` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionCanonicalCharts.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19144/19152] Replayed DMMACProof.SubmissionGenericGeometry
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Analysis.Normed.Module.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.MeasureTheory.Measure.Haar.Unique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Topology.MetricSpace.HausdorffDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Analysis.Analytic.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Analysis.Normed.Operator.Banach` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Analysis.Normed.Ring.Units` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19145/19152] Ran DMMACProof.SubmissionGenericGeometry:irArts
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Analysis.Normed.Module.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.MeasureTheory.Measure.Haar.Unique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Topology.MetricSpace.HausdorffDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Analysis.Analytic.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Analysis.Normed.Operator.Banach` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericGeometry.lean: imports `Mathlib.Analysis.Normed.Ring.Units` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19146/19152] Built DMMACProof.SubmissionIncidenceRank (21s)
+warning: DMMACProof\SubmissionIncidenceRank.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19147/19152] Ran DMMACProof.SubmissionIncidenceRank:irArts
+warning: DMMACProof\SubmissionIncidenceRank.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19148/19158] Built DMMACProof.SubmissionIncidenceGeometry (21s)
+warning: DMMACProof\SubmissionIncidenceGeometry.lean: imports `Mathlib.Analysis.Analytic.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceGeometry.lean: imports `Mathlib.Analysis.Normed.Module.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceGeometry.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceGeometry.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceGeometry.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/SubmissionIncidenceGeometry.lean:150:0: automatically included section variable(s) unused in theorem `DMMAC.Genericity.ProjectionAtlas.cover_of_bound`:
+  [FiniteDimensional ℝ V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionIncidenceGeometry.lean:201:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [19149/19158] Ran DMMACProof.SubmissionIncidenceGeometry:irArts
+warning: DMMACProof\SubmissionIncidenceGeometry.lean: imports `Mathlib.Analysis.Analytic.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceGeometry.lean: imports `Mathlib.Analysis.Normed.Module.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceGeometry.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceGeometry.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceGeometry.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19150/19158] Built DMMACProof.SubmissionIncidenceDerivative (21s)
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.Deriv.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.Deriv.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19151/19158] Ran DMMACProof.SubmissionIncidenceDerivative:irArts
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.Deriv.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.Deriv.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionIncidenceDerivative.lean: imports `Mathlib.LinearAlgebra.Matrix.Kronecker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19152/19164] Built DMMACProof.SubmissionComplexSlice (23s)
+warning: DMMACProof\SubmissionComplexSlice.lean: imports `Mathlib.Analysis.Calculus.FDeriv.RestrictScalars` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19153/19164] Ran DMMACProof.SubmissionComplexSlice:irArts
+warning: DMMACProof\SubmissionComplexSlice.lean: imports `Mathlib.Analysis.Calculus.FDeriv.RestrictScalars` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19154/19164] Built DMMACProof.SubmissionParameterDerivative (19s)
+warning: DMMACProof\SubmissionParameterDerivative.lean: imports `Mathlib.Analysis.Matrix.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionParameterDerivative.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19155/19164] Ran DMMACProof.SubmissionParameterDerivative:irArts
+warning: DMMACProof\SubmissionParameterDerivative.lean: imports `Mathlib.Analysis.Matrix.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionParameterDerivative.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19156/19166] Built DMMACProof.SubmissionTwoUseCoordinates (25s)
+✔ [19158/19172] Built DMMACProof.SubmissionPatternCover (22s)
+⚠ [19160/19172] Built DMMACProof.SubmissionTwoUseCharts (20s)
+warning: DMMACProof\SubmissionTwoUseCharts.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19161/19172] Ran DMMACProof.SubmissionTwoUseCharts:irArts
+warning: DMMACProof\SubmissionTwoUseCharts.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19162/19172] Built DMMACProof.SubmissionTwoUseTransport (19s)
+warning: DMMACProof\SubmissionTwoUseTransport.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19163/19172] Ran DMMACProof.SubmissionTwoUseTransport:irArts
+warning: DMMACProof\SubmissionTwoUseTransport.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19164/19172] Built DMMACProof.SubmissionTernaryAssembly (28s)
+✔ [19165/19172] Built DMMACProof.SubmissionIncidenceRealification (19s)
+✔ [19168/19174] Built DMMACProof.SubmissionTwoUseGenericity (19s)
+✔ [19170/19182] Built DMMACProof.SubmissionIncidenceAssembly (19s)
+⚠ [19172/19182] Replayed DMMACProof.SubmissionGenericUnique
+warning: DMMACProof\SubmissionGenericUnique.lean: imports `Mathlib.Topology.MetricSpace.HausdorffDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19173/19182] Ran DMMACProof.SubmissionGenericUnique:irArts
+warning: DMMACProof\SubmissionGenericUnique.lean: imports `Mathlib.Topology.MetricSpace.HausdorffDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19174/19198] Replayed DMMACProof.SubmissionGenericUniqueCapacity
+warning: DMMACProof\SubmissionGenericUniqueCapacity.lean: imports `Mathlib.Analysis.Convex.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericUniqueCapacity.lean: imports `Mathlib.Analysis.Calculus.Rademacher` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19175/19198] Ran DMMACProof.SubmissionGenericUniqueCapacity:irArts
+warning: DMMACProof\SubmissionGenericUniqueCapacity.lean: imports `Mathlib.Analysis.Convex.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericUniqueCapacity.lean: imports `Mathlib.Analysis.Calculus.Rademacher` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19176/19198] Replayed DMMACProof.SubmissionGenericUniqueTies
+warning: DMMACProof\SubmissionGenericUniqueTies.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19177/19198] Ran DMMACProof.SubmissionGenericUniqueTies:irArts
+warning: DMMACProof\SubmissionGenericUniqueTies.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19180/19198] Replayed DMMACProof.SubmissionGenericUniqueRecovery
+warning: DMMACProof/SubmissionGenericUniqueRecovery.lean:28:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueRecovery.0.DMMAC.Genericity.exists_input_minor`:
+  [Nonempty A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19182/19198] Replayed DMMACProof.SubmissionGenericUniqueInverse
+warning: DMMACProof/SubmissionGenericUniqueInverse.lean:27:0: automatically included section variable(s) unused in theorem `DMMAC.Genericity.erase_other`:
+  [Fintype A]
+  [Fintype B]
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueInverse.lean:41:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueInverse.0.DMMAC.Genericity.recoverIntercepts_eq`:
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueInverse.lean:115:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueInverse.0.DMMAC.Genericity.erase_mixture_difference`:
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueInverse.lean:143:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/SubmissionGenericUniqueInverse.lean:143:60: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19184/19198] Replayed DMMACProof.SubmissionGenericUniqueRegularity
+warning: DMMACProof\SubmissionGenericUniqueRegularity.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/SubmissionGenericUniqueRegularity.lean:29:0: automatically included section variable(s) unused in theorem `DMMAC.Genericity.analytic_entry`:
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueRegularity.lean:40:0: automatically included section variable(s) unused in theorem `DMMAC.Genericity.analytic_columnWeight`:
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueRegularity.lean:46:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueRegularity.0.DMMAC.Genericity.analytic_odds`:
+  [Fintype O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueRegularity.lean:112:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueRegularity.0.DMMAC.Genericity.prodDist_fun`:
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19185/19198] Ran DMMACProof.SubmissionGenericUniqueRegularity:irArts
+warning: DMMACProof\SubmissionGenericUniqueRegularity.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19186/19198] Replayed DMMACProof.SubmissionGenericUniqueChart
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:36:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:24:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueChart.0.DMMAC.Genericity.fillFace_values`:
+  [Nonempty A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:78:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueChart.0.DMMAC.Genericity.realize_differentiable`:
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:104:0: automatically included section variable(s) unused in theorem `DMMAC.Genericity.card_tieParameters`:
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:166:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueChart.0.DMMAC.Genericity.usedExcept_bound`:
+  [Nonempty A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:181:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [usedExcept, ha] at hin
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:171:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueChart.0.DMMAC.Genericity.usedExcept_bound_strict`:
+  [Nonempty A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:184:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueChart.0.DMMAC.Genericity.missing_face`:
+  [Nonempty A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:187:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueChart.0.DMMAC.Genericity.chooses_minor`:
+  [Nonempty A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:187:46: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DMMACProof/SubmissionGenericUniqueChart.lean:187:61: Variable name `hp'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19190/19204] Replayed DMMACProof.SubmissionGenericUniqueScalar
+warning: DMMACProof/SubmissionGenericUniqueScalar.lean:21:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueScalar.0.DMMAC.Genericity.average_output_test`:
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueScalar.lean:115:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueScalar.0.DMMAC.Genericity.analytic_columnValue`:
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19192/19204] Replayed DMMACProof.SubmissionGenericUniqueCritical
+warning: DMMACProof/SubmissionGenericUniqueCritical.lean:46:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueCritical.0.DMMAC.Genericity.sign_open`:
+  [Fintype A]
+  [Fintype B]
+  [Fintype O]
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] [Fintype O] [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueCritical.lean:50:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueCritical.0.DMMAC.Genericity.sign_connected`:
+  [Fintype A]
+  [Fintype B]
+  [Fintype O]
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] [Fintype O] [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueCritical.lean:59:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueCritical.0.DMMAC.Genericity.analytic_proj`:
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueCritical.lean:79:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueCritical.0.DMMAC.Genericity.row_of_coordinates`:
+  [Fintype A]
+  [Fintype B]
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueCritical.lean:159:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueCritical.0.DMMAC.Genericity.card_critical`:
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19194/19204] Replayed DMMACProof.SubmissionGenericUniqueWitness
+warning: DMMACProof/SubmissionGenericUniqueWitness.lean:47:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueWitness.0.DMMAC.Genericity.mix_pos`:
+  [Fintype O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueWitness.lean:147:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueWitness.0.DMMAC.Genericity.witness_entry`:
+  [Fintype A]
+  [Fintype B]
+  [Nonempty A]
+  [Nonempty B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] [Nonempty A] [Nonempty B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueWitness.lean:158:8: automatically included section variable(s) unused in theorem `_private.DMMACProof.SubmissionGenericUniqueWitness.0.DMMAC.Genericity.atom_average`:
+  [Nonempty A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DMMACProof/SubmissionGenericUniqueWitness.lean:161:34: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/SubmissionGenericUniqueWitness.lean:161:34: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19198/19210] Built DMMACProof.SubmissionGenericRankAlgebra (31s)
+warning: DMMACProof\SubmissionGenericRankAlgebra.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19199/19210] Ran DMMACProof.SubmissionGenericRankAlgebra:irArts
+warning: DMMACProof\SubmissionGenericRankAlgebra.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19200/19210] Built DMMACProof.SubmissionGenericRankStationary (23s)
+warning: DMMACProof\SubmissionGenericRankStationary.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericRankStationary.lean: imports `Mathlib.Analysis.Calculus.LocalExtr.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19201/19222] Ran DMMACProof.SubmissionGenericRankStationary:irArts
+warning: DMMACProof\SubmissionGenericRankStationary.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericRankStationary.lean: imports `Mathlib.Analysis.Calculus.LocalExtr.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19202/19222] Built DMMACProof.SubmissionGenericRankTranslation (21s)
+warning: DMMACProof\SubmissionGenericRankTranslation.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19203/19222] Ran DMMACProof.SubmissionGenericRankTranslation:irArts
+warning: DMMACProof\SubmissionGenericRankTranslation.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19204/19222] Built DMMACProof.SubmissionGenericRankMixed (20s)
+✔ [19206/19230] Built DMMACProof.SubmissionGenericRankIncidence (20s)
+⚠ [19208/19230] Built DMMACProof.SubmissionGenericRankBorder (26s)
+warning: DMMACProof\SubmissionGenericRankBorder.lean: imports `Mathlib.LinearAlgebra.Dual.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19209/19230] Ran DMMACProof.SubmissionGenericRankBorder:irArts
+warning: DMMACProof\SubmissionGenericRankBorder.lean: imports `Mathlib.LinearAlgebra.Dual.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19210/19230] Built DMMACProof.SubmissionGenericRankLines (35s)
+warning: DMMACProof\SubmissionGenericRankLines.lean: imports `Mathlib.MeasureTheory.Function.Jacobian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19211/19234] Ran DMMACProof.SubmissionGenericRankLines:irArts
+warning: DMMACProof\SubmissionGenericRankLines.lean: imports `Mathlib.MeasureTheory.Function.Jacobian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19212/19234] Built DMMACProof.SubmissionGenericRankSelector (19s)
+⚠ [19214/19236] Built DMMACProof.SubmissionGenericRankPosition (21s)
+warning: DMMACProof\SubmissionGenericRankPosition.lean: imports `Mathlib.MeasureTheory.Function.Jacobian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19215/19236] Ran DMMACProof.SubmissionGenericRankPosition:irArts
+warning: DMMACProof\SubmissionGenericRankPosition.lean: imports `Mathlib.MeasureTheory.Function.Jacobian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19216/19242] Built DMMACProof.SubmissionGenericRankThreeRows (21s)
+✔ [19218/19242] Built DMMACProof.SubmissionGenericRankRegular (33s)
+⚠ [19220/19242] Built DMMACProof.SubmissionGenericRank (41s)
+warning: DMMACProof\SubmissionGenericRank.lean: imports `Mathlib.Data.Fintype.EquivFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19221/19242] Ran DMMACProof.SubmissionGenericRank:irArts
+warning: DMMACProof\SubmissionGenericRank.lean: imports `Mathlib.Data.Fintype.EquivFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19222/19242] Built DMMACProof.SubmissionOutputTransport (39s)
+✔ [19224/19242] Built DMMACProof.SubmissionGenericRankProjection (35s)
+✔ [19226/19242] Built DMMACProof.SubmissionGenericRankTwoColumns (20s)
+⚠ [19227/19242] Built DMMACProof.SubmissionGenericRankUnused (26s)
+warning: DMMACProof\SubmissionGenericRankUnused.lean: imports `Mathlib.MeasureTheory.Measure.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericRankUnused.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19228/19242] Ran DMMACProof.SubmissionGenericRankUnused:irArts
+warning: DMMACProof\SubmissionGenericRankUnused.lean: imports `Mathlib.MeasureTheory.Measure.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionGenericRankUnused.lean: imports `Mathlib.MeasureTheory.Constructions.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19230/19242] Built DMMACProof.SubmissionGenericRankInterior (31s)
+✔ [19231/19248] Built DMMACProof.SubmissionGenericRankRestrict (19s)
+✔ [19232/19250] Built DMMACProof.SubmissionGenericRankFubini (20s)
+⚠ [19236/19250] Built DMMACProof.SubmissionBinaryRankPlane (30s)
+warning: DMMACProof\SubmissionBinaryRankPlane.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionBinaryRankPlane.lean: imports `Mathlib.Analysis.Calculus.Taylor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/SubmissionBinaryRankPlane.lean:41:33: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [law, Matrix.cons_val_one, hsq, hd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/SubmissionBinaryRankPlane.lean:41:54: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [law, Matrix.cons_val_zero, hsq, hd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/SubmissionBinaryRankPlane.lean:104:83: This simp argument is unused:
+  skew
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hessian, average, law, score, basis, linearInput, linearColumn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [19237/19250] Built DMMACProof.SubmissionGenericRankActive (20s)
+⚠ [19239/19250] Ran DMMACProof.SubmissionBinaryRankPlane:irArts
+warning: DMMACProof\SubmissionBinaryRankPlane.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionBinaryRankPlane.lean: imports `Mathlib.Analysis.Calculus.Taylor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [19240/19250] Built DMMACProof.SubmissionBinaryRankColumns (20s)
+info: DMMACProof/SubmissionBinaryRankColumns.lean:24:85: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: DMMACProof/SubmissionBinaryRankColumns.lean:24:85: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+✔ [19241/19264] Built DMMACProof.SubmissionGenericRankCompleteRows (20s)
+✔ [19244/19264] Built DMMACProof.SubmissionBinaryRankStationary (21s)
+⚠ [19245/19264] Built DMMACProof.SubmissionBinaryRankDirection (21s)
+warning: DMMACProof/SubmissionBinaryRankDirection.lean:70:4: Unused tactic linter: `change
+  mass W s t y * (c * firstMoment W s t y + d * secondMoment W s t y) = mass W s t y * 0` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [19246/19272] Built DMMACProof.SubmissionGenericRankBoundary (21s)
+⚠ [19250/19272] Built DMMACProof.SubmissionBinaryRankTaylor (21s)
+warning: DMMACProof\SubmissionBinaryRankTaylor.lean: imports `Mathlib.Analysis.Calculus.LHopital` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionBinaryRankTaylor.lean: imports `Mathlib.Analysis.Calculus.Deriv.Slope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:40:16: This simp argument is unused:
+  gradCore
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.add_apply, Pi.sub_apply, h₁, h₂, add_zero, mul_one, one_mul, div_one, one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:40:25: This simp argument is unused:
+  Pi.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gradCore, Pi.sub_apply, h₁, h₂, add_zero, mul_one, one_mul, div_one, one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:40:38: This simp argument is unused:
+  Pi.sub_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gradCore, Pi.add_apply, h₁, h₂, add_zero, mul_one, one_mul, div_one, one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:40:74: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [gradCore, Pi.add_apply, Pi.sub_apply, h₁, h₂, add_zero, mul_one, div_one, one_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:39:49: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:39:38: Unused tactic linter: `(funext z; rfl)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:85:56: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:85:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:85:21: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:85:33: Unused tactic linter: `rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: DMMACProof/SubmissionBinaryRankTaylor.lean:85:56: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [19251/19272] Ran DMMACProof.SubmissionBinaryRankTaylor:irArts
+warning: DMMACProof\SubmissionBinaryRankTaylor.lean: imports `Mathlib.Analysis.Calculus.LHopital` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionBinaryRankTaylor.lean: imports `Mathlib.Analysis.Calculus.Deriv.Slope` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19252/19276] Built DMMACProof.SubmissionBinaryRankStrata (12s)
+warning: DMMACProof\SubmissionBinaryRankStrata.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionBinaryRankStrata.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19253/19276] Ran DMMACProof.SubmissionBinaryRankStrata:irArts
+warning: DMMACProof\SubmissionBinaryRankStrata.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Analytic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: DMMACProof\SubmissionBinaryRankStrata.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19254/19278] Built DMMACProof.SubmissionBinaryRankMinor (20s)
+warning: DMMACProof/SubmissionBinaryRankMinor.lean:90:26: This simp argument is unused:
+  hV
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, wedge, hU, hZ, hswap, Pi.sub_apply, Pi.smul_apply, two_smul, Pi.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/SubmissionBinaryRankMinor.lean:90:51: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, wedge, hU, hV, hZ, hswap, Pi.sub_apply, two_smul, Pi.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/SubmissionBinaryRankMinor.lean:93:32: This simp argument is unused:
+  hswap
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, wedge, hU, hV, hZ, Pi.sub_apply, Pi.smul_apply, two_smul, Pi.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/SubmissionBinaryRankMinor.lean:93:51: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, wedge, hU, hV, hZ, hswap, Pi.sub_apply, two_smul, Pi.add_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DMMACProof/SubmissionBinaryRankMinor.lean:123:35: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hsk, mul_one, one_pow] at hu hv hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [19257/19282] Built DMMACProof.SubmissionJointRank (19s)
+warning: DMMACProof\SubmissionJointRank.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19258/19282] Ran DMMACProof.SubmissionJointRank:irArts
+warning: DMMACProof\SubmissionJointRank.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19259/19282] Built DMMACProof.SubmissionBinaryRankAnalytic (23s)
+warning: DMMACProof\SubmissionBinaryRankAnalytic.lean: imports `Mathlib.Analysis.Convex.PathConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19260/19282] Ran DMMACProof.SubmissionBinaryRankAnalytic:irArts
+warning: DMMACProof\SubmissionBinaryRankAnalytic.lean: imports `Mathlib.Analysis.Convex.PathConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19261/19282] Built DMMACProof.SubmissionScalarBound (22s)
+warning: DMMACProof\SubmissionScalarBound.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [19262/19282] Ran DMMACProof.SubmissionScalarBound:irArts
+warning: DMMACProof\SubmissionScalarBound.lean: imports `Mathlib.Analysis.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [19263/19282] Built DMMACProof.SubmissionAsymmetricExample (43s)
+✔ [19265/19282] Built DMMACProof.SubmissionAdderFloorApplication (23s)
+✔ [19267/19282] Built DMMACProof.SubmissionBinaryRankDomain (20s)
+⚠ [19269/19282] Built DMMACProof.SubmissionBinaryRankReconstruction (22s)
+warning: DMMACProof/SubmissionBinaryRankReconstruction.lean:159:35: This simp argument is unused:
+  ite_eq_left (show (0 : Fin 2) = 0 from rfl)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [channelMap, wt, ueq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [19271/19282] Built DMMACProof.SubmissionBinaryRankSmooth (20s)
+✔ [19273/19282] Built DMMACProof.SubmissionBinaryRankDifferential (20s)
+✔ [19275/19282] Built DMMACProof.SubmissionBinaryRank (20s)
+✔ [19277/19282] Built DMMACProof.SubmissionGenericOneUse (19s)
+✔ [19279/19282] Built DMMACProof.SubmissionAlphabetThreshold (19s)
+✔ [19281/19282] Built DMMACProof (35s)
+Build completed successfully (19282 jobs).
