@@ -18,7 +18,7 @@ run_cmd do
   let mut count : Nat := 0
   let mut modules : NameSet := {}
   let mut seen : NameSet := {}
-  for file in ← IO.FS.readDir "DMMACProof" do
+  for file in ← (System.FilePath.mk "DMMACProof").readDir do
     if file.path.extension == some "lean" then
       let some stem := file.path.fileStem | throwError "Missing module name for {file.path}"
       let mod := Name.str `DMMACProof stem
