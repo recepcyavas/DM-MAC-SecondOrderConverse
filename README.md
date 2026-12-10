@@ -47,6 +47,8 @@ For Section V, the fixed-floor reference estimates include the divergence of the
 
 To reproduce the four decimal approximations for the asymmetric example, run `python checks/asymmetric_coefficients.py` with Python 3. The script uses the Python standard library and compares two quadrature orders. [Numerical calculation](checks/asymmetric_coefficients.py)
 
+The renamed proofs passed the Windows and Linux builds. The axiom audit checked 5,407 declarations in 398 modules. All 34 renamed declarations retain their elaborated types (up to renaming and bound-variable labels), universe parameters, and transitive axioms. [Current axiom report](verification/renamed-axioms.txt) · [Linux build and audit](https://github.com/recepcyavas/DM-MAC-SecondOrderConverse/actions/runs/48592086027)
+
 ## Lebesgue-almost-everywhere result after Theorem 2
 
 For each fixed weight $0<\alpha\leq 1$, suppose $|\mathcal Y|\geq |\mathcal X_1|+|\mathcal X_2|-1$. Outside a Lebesgue-null set of channel matrices, every maximizing product input that gives both users positive corner rates is the unique maximizer. The channel is strictly positive and satisfies the information-gap, stacked-rank, and two-use identifiability conditions of Theorem 2. Lebesgue measure is taken in the free coordinates of the stochastic rows. The exceptional set may depend on the weight and is chosen before the input distribution or its support.

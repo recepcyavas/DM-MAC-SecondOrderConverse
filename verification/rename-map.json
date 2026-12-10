@@ -8,6 +8,7 @@
     {
       "before": "DMMAC.BinaryAdditive.propositionOne",
       "after": "DMMAC.BinaryAdditive.binaryAdditive_converse_hypotheses",
+      "renamed_kernel_type_sha256": "91bff533e34c33584a25bceedf0f0afc18cd9faef7402b4aad1847fd4db1d3f5",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -17,6 +18,7 @@
     {
       "before": "DMMAC.Genericity.paperRemark",
       "after": "DMMAC.Genericity.almostEvery_channel_satisfies_converse_hypotheses",
+      "renamed_kernel_type_sha256": "bd23eaf9607c2a888b68bbcf1767fb825f1a6fd0d8b7abad97355e262cc63907",
       "axioms": [
         "Classical.choice",
         "DMMAC.Literature.deTeranDopico",
@@ -34,6 +36,7 @@
     {
       "before": "DMMAC.Submission.CellIntegral.lemmaTwelve",
       "after": "DMMAC.Submission.CellIntegral.exists_cell_pair_with_weak_limit",
+      "renamed_kernel_type_sha256": "e9d2fdf4d3985efc6092e0f0f2970a01f23eddb7b1b0108fee4eaf4c4deee37b",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -43,6 +46,7 @@
     {
       "before": "DMMAC.Submission.CellIntegral.theoremTwo",
       "after": "DMMAC.Submission.CellIntegral.weightedSumRate_secondOrder_converse",
+      "renamed_kernel_type_sha256": "35cd62004e925378873ee7c2663e2a2f64174e3ae97e589c3f575def01eda2d6",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -52,6 +56,7 @@
     {
       "before": "DMMAC.Submission.corollaryOne",
       "after": "DMMAC.Submission.weightedSumRate_secondOrder_expansion",
+      "renamed_kernel_type_sha256": "d3cf0bd10ad3e3ab98c4d24a4b75ec8e714098823adf3d0dea5e5c50681cfb2b",
       "axioms": [
         "Classical.choice",
         "DMMAC.Literature.caffarelliTransport",
@@ -70,6 +75,7 @@
     {
       "before": "DMMAC.Submission.propositionFive",
       "after": "DMMAC.Submission.adderExamples_fullSupport_and_expansion",
+      "renamed_kernel_type_sha256": "e0685a68741489a35fb0171a39b5349cf21a722d06cd07fa817e417767f6291e",
       "axioms": [
         "Classical.choice",
         "DMMAC.Literature.caffarelliTransport",
@@ -89,6 +95,7 @@
     {
       "before": "DMMAC.Submission.propositionFour",
       "after": "DMMAC.Submission.dependentInputs_strict_secondOrder_gain",
+      "renamed_kernel_type_sha256": "3c66d258d2ef5aed698f8455d7520d7be504883b5c2e9e3f2425a4ac016fd564",
       "axioms": [
         "Classical.choice",
         "DMMAC.Literature.scarlettSumFace",
@@ -99,6 +106,7 @@
     {
       "before": "DMMAC.Submission.propositionThree",
       "after": "DMMAC.Submission.exists_retained_rectangle",
+      "renamed_kernel_type_sha256": "57f3fe6de6e097cc5030544fc4420b56e1f9c77c9af50af711911e1bdb45a119",
       "axioms": [
         "Classical.choice",
         "DMMAC.Literature.tanSelection",
@@ -109,6 +117,7 @@
     {
       "before": "DMMAC.Submission.propositionTwo",
       "after": "DMMAC.Submission.iid_coefficient_le_constantComposition_eq_iff",
+      "renamed_kernel_type_sha256": "7c19e64fad858959965acb410479d84ff5ceae8a9514bbea9f9250c66d9b5431",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -118,6 +127,7 @@
     {
       "before": "DMMAC.Submission.theoremOne",
       "after": "DMMAC.Submission.weightedSumRate_secondOrder_achievability",
+      "renamed_kernel_type_sha256": "9d57590b31441e21abf3923f7b02c3a1ea5151db7e601aafe6c0600f811158b1",
       "axioms": [
         "Classical.choice",
         "DMMAC.Literature.scarlettLocal",
@@ -128,6 +138,7 @@
     {
       "before": "DMMAC.Submission.theoremThree",
       "after": "DMMAC.Submission.generalizedAdder_secondOrder_expansion",
+      "renamed_kernel_type_sha256": "73c99b368909a66cf379f1940d00ba54f0e803120463bd2cedda6e833846a2ef",
       "axioms": [
         "Classical.choice",
         "DMMAC.Literature.caffarelliTransport",
@@ -146,6 +157,7 @@
     {
       "before": "DMMAC.Submission.theoremTwo",
       "after": "DMMAC.Submission.weightedSumRate_secondOrder_converse",
+      "renamed_kernel_type_sha256": "ae96fe1eab7c5ac13a19ff605033b4b3d3f1b8ae11f16c63c9235cb561905b85",
       "axioms": [
         "Classical.choice",
         "DMMAC.Literature.caffarelliTransport",
@@ -164,6 +176,7 @@
     {
       "before": "DMMAC.dependentMACProposition",
       "after": "DMMAC.dependentInputGainStatement",
+      "renamed_kernel_type_sha256": "02ea0cece15720c9288addbbef471e34b2f2432848d47a9e51f3d9cf9b6c56a7",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -173,6 +186,7 @@
     {
       "before": "DMMAC.dependentMAC_proposition",
       "after": "DMMAC.dependentMAC_secondOrder_gain",
+      "renamed_kernel_type_sha256": "1a551d39656d7eb736fb309ac051fd88c6a522c6e19acd97f60b3bb47a2afa33",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -182,6 +196,7 @@
     {
       "before": "DMMAC.lemmaEight",
       "after": "DMMAC.input_offDiagonal_covariance_sublinear",
+      "renamed_kernel_type_sha256": "ab96e0595e2021572da8bde99dc1f58c8d236d57281cc864dfcbeeff0b2629f7",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -191,6 +206,7 @@
     {
       "before": "DMMAC.lemmaEleven",
       "after": "DMMAC.cell_reference_error_mean_square_vanishes",
+      "renamed_kernel_type_sha256": "bcff22678170946681d73876bb4aca2da49a10c2947eba6410385f69606c7dfb",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -200,6 +216,7 @@
     {
       "before": "DMMAC.lemmaFour",
       "after": "DMMAC.exists_retained_codebook_partitions",
+      "renamed_kernel_type_sha256": "1e507c4e2f50235fb4ff497cb723880bb5279822c141090d1379578d066367bd",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -209,6 +226,7 @@
     {
       "before": "DMMAC.lemmaSeven",
       "after": "DMMAC.input_residuals_le_twoUse_output_residual",
+      "renamed_kernel_type_sha256": "703aab7d8ebc500469e4b880810d6039f6dc50df2e508a5e9e90dc489ea952f8",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -218,6 +236,7 @@
     {
       "before": "DMMAC.lemmaSix",
       "after": "DMMAC.output_offDiagonal_covariance_sublinear",
+      "renamed_kernel_type_sha256": "c856629c0b769add26d14fb18b2709da4ba4deef290443bc3e73658aa2cbd382",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -227,6 +246,7 @@
     {
       "before": "DMMAC.lemmaTen",
       "after": "DMMAC.cell_characteristic_gaussian_limit",
+      "renamed_kernel_type_sha256": "0b41f2a808d723022a25268e727772bc6a7ed9e186611c7928d272cc740cfc8c",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -236,6 +256,7 @@
     {
       "before": "DMMAC.lemmaTen_interaction_variance",
       "after": "DMMAC.cell_interaction_variance_limit",
+      "renamed_kernel_type_sha256": "55d2130e8cf21ff792a53160debc763e03ed07f692b2233c7dc4305b4b06f2a6",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -245,6 +266,7 @@
     {
       "before": "DMMAC.lemmaTen_interaction_variance_from_parts",
       "after": "DMMAC.cell_interaction_variance_limit_of_components",
+      "renamed_kernel_type_sha256": "61aa13ba9df766018cc874037a7a461ca3ebc2d0a2c131a338c05bed1981f404",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -254,6 +276,7 @@
     {
       "before": "DMMAC.lemmaTen_noise_cf",
       "after": "DMMAC.cell_noise_characteristic_approximation",
+      "renamed_kernel_type_sha256": "5ab402d207560dea1f589b201a5533848130cfe2ba22613af3a467722771aa93",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -263,6 +286,7 @@
     {
       "before": "DMMAC.lemmaTen_noise_variance",
       "after": "DMMAC.cell_noise_variance_limit",
+      "renamed_kernel_type_sha256": "725c82057ff32a27d03ea5930f55884adde47b65995fc83c51d21da1e0baa727",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -272,6 +296,7 @@
     {
       "before": "DMMAC.lemmaTen_of_bilinear_cutoff",
       "after": "DMMAC.cell_characteristic_limit_of_bilinear_cutoff",
+      "renamed_kernel_type_sha256": "830df3b8207dea366c68294b6db839e678fcb5b98a8e9f8e7e84ac1bd276120f",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -281,6 +306,7 @@
     {
       "before": "DMMAC.lemmaTen_projection_of_component_limits",
       "after": "DMMAC.cell_projection_of_component_limits",
+      "renamed_kernel_type_sha256": "15422c2bde96d7f9e0dd4e325988ac011651cc9310d2f4850ec25610dc663fa1",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -290,6 +316,7 @@
     {
       "before": "DMMAC.lemmaTen_uniform_cell_interaction",
       "after": "DMMAC.uniform_cell_interaction_gaussian_approximation",
+      "renamed_kernel_type_sha256": "9647598dee82341d4dc751fe4afa8ddf5d0e2294213712e164485f93be2ac897",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -299,6 +326,7 @@
     {
       "before": "DMMAC.lemmaTwelve",
       "after": "DMMAC.exists_cell_pair_with_weak_limit",
+      "renamed_kernel_type_sha256": "13ece7298efbb02cbc66a62480abbb8aefd964e71d3b1c052eb665fe46db524b",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -308,6 +336,7 @@
     {
       "before": "DMMAC.smoothed_lemmaFour_of_mean_bounds",
       "after": "DMMAC.smoothed_codebook_partitions_of_mean_bounds",
+      "renamed_kernel_type_sha256": "29cc8bb9f179c3906c6b84a7c783450dd3ac4ff9dcfba6c678ac482908344d8b",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -317,6 +346,7 @@
     {
       "before": "DMMAC.theoremThree",
       "after": "DMMAC.generalizedAdder_secondOrder_expansion",
+      "renamed_kernel_type_sha256": "84904343760e9075e7a4f6a20dee3364deabc0c8ef2b568ec6569824ae207295",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -326,6 +356,7 @@
     {
       "before": "DMMAC.theoremThreeStatement",
       "after": "DMMAC.generalizedAdderExpansionStatement",
+      "renamed_kernel_type_sha256": "3164367e6d43e07e6f9da12a8b77f6f5bfa09449f82ef1591e9219e65e054ac9",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -335,6 +366,7 @@
     {
       "before": "DMMAC.theoremThree_of_smoothed_cell_limit",
       "after": "DMMAC.generalizedAdder_expansion_of_smoothed_cell_limit",
+      "renamed_kernel_type_sha256": "5fdc1e431f8f3b7ba2c6ddd102b68bd7701bf01e3d7ede62f79d254fd25bce2e",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -344,6 +376,7 @@
     {
       "before": "DMMAC.theoremTwo",
       "after": "DMMAC.weightedSumRate_secondOrder_converse",
+      "renamed_kernel_type_sha256": "35cd62004e925378873ee7c2663e2a2f64174e3ae97e589c3f575def01eda2d6",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
@@ -353,11 +386,14 @@
     {
       "before": "DMMAC.theoremTwoStatement",
       "after": "DMMAC.weightedSumConverseStatement",
+      "renamed_kernel_type_sha256": "d9e8f340c3577f00608fbb2d76eb7f1c5de5d9e3f5dd493ca2f287d52db292bf",
       "axioms": [
         "Classical.choice",
         "Quot.sound",
         "propext"
       ]
     }
-  ]
+  ],
+  "comparison": "SHA-256 of the tokenized representation of the elaborated kernel type after renaming constant references and normalizing binder labels. Binder modes, bound-variable indices, universe parameters and transitive axiom sets were checked.",
+  "checked_proof_commit": "eb5b231220f7c8addea0dc2c703a569026c48bd0"
 }
