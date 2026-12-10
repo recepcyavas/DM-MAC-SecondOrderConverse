@@ -107,7 +107,7 @@ theorem dependentMAC_liminf (q : Ioo (0:ℝ) (1/2)) (ε : Ioo (0:ℝ) 1)
   | top => exact (not_lt_of_ge le_top ht).elim
 
 /-- The propositions of Section IV expressed in the channel model of Section II. -/
-def dependentMACProposition (q : Ioo (0:ℝ) (1/2)) : Prop :=
+def dependentInputGainStatement (q : Ioo (0:ℝ) (1/2)) : Prop :=
   let W := dependentMAC q
   (∀ x y, 0 < W.transition x y) ∧
   positiveGap W binaryUniform binaryUniform ∧
@@ -127,9 +127,9 @@ def dependentMACProposition (q : Ioo (0:ℝ) (1/2)) : Prop :=
 
 /-- Proposition 2, with the single-active-constraint constant-composition
 inner bound of Scarlett, Martinez, and Guillén i Fàbregas as its literature input. -/
-theorem dependentMAC_proposition (q : Ioo (0:ℝ) (1/2))
+theorem dependentMAC_secondOrder_gain (q : Ioo (0:ℝ) (1/2))
     (source : ∀ ε : Ioo (0:ℝ) 1, ScarlettSumFaceInnerBound (dependentMAC q).paired ε) :
-    dependentMACProposition q := by
+    dependentInputGainStatement q := by
   refine ⟨dependentMAC_pos q, dependentMAC_positiveGap q, dependentMAC_capacity q,
     dependentMAC_unique_optimizer q, dependentMAC_noise_variance q, ?_, ?_,
     dependentMAC_rank_fails q, dependentMAC_twoUse_fails q⟩

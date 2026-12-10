@@ -33,7 +33,7 @@ variable {W : Channel X₁ X₂ Y} {ε : Set.Ioo (0:ℝ) 1} {α : Set.Ioc (0:ℝ
 /-- Lemma 12 applied to the actual scores and partitions. The only asymptotic
 input beyond the bounds proved in Part A is the characteristic-function
 conclusion of Lemma 10 for the interaction and channel noise. -/
-theorem lemmaTwelve (hW : ∀ x y, 0 < W.transition x y)
+theorem exists_cell_pair_with_weak_limit (hW : ∀ x y, 0 < W.transition x y)
     (c : OptimalCodeSequence W ε α) (r : RectangleSequence c)
     (P : ∀ k, Finpartition (univ : Finset (r k).first))
     (S : ∀ k, Finpartition (univ : Finset (r k).second))
@@ -68,7 +68,7 @@ theorem lemmaTwelve (hW : ∀ x y, 0 < W.transition x y)
     · filter_upwards [hb] with k hk
       rw [← partition_entropy_uniform,← partition_entropy_uniform]
       linarith only [hk.1.entropy_le,hk.2.entropy_le]
-  · obtain ⟨f,hf,hlarge⟩ := lemmaEleven W hW KH KΦ
+  · obtain ⟨f,hf,hlarge⟩ := cell_reference_error_mean_square_vanishes W hW KH KΦ
     apply tendsto_of_tendsto_of_tendsto_of_le_of_le' tendsto_const_nhds (hf.comp (tendsto_add_atTop_nat 1))
     · exact Eventually.of_forall (fun k =>
         expect_nonneg ((retainedJoint_isPMF W (c.code k) (r k).first_nonempty

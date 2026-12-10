@@ -78,7 +78,7 @@ theorem converse_of_gaussian_limit (hW : ∀ x y, 0 < W.transition x y)
     partA W α ε hW hOpt hGap hRank inner tan subGauss
   obtain ⟨P,S,hgood⟩ := partitions_from_eventual c r hevent
   let ν : ProbabilityMeasure ActiveDensitySpace := ⟨multivariateGaussian 0 (dispersion W s₁ s₂),inferInstance⟩
-  have hs := lemmaTwelve hW c r P S KH KΦ ν hgood (hcf KH KΦ hKH hKΦ c r P S hgood)
+  have hs := exists_cell_pair_with_weak_limit hW c r P S KH KΦ ν hgood (hcf KH KΦ hKH hKΦ c r P S hgood)
   exact converseUpper_of_selected_cells hW s₁ s₂ c r P S hs
 
 /-- The strict-weight instance, as used in Parts A--C. -/

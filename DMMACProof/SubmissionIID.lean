@@ -40,7 +40,7 @@ theorem optimizer_covariance_correction
 
 /-- Proposition 2. The i.i.d. coefficient uses the uncorrected covariance at
 the same maximizing product input and the same fixed error probability. -/
-theorem propositionTwo (W : Channel X₁ X₂ Y)
+theorem iid_coefficient_le_constantComposition_eq_iff (W : Channel X₁ X₂ Y)
     (α : Ioc (0:ℝ) 1) {p : X₁ → ℝ} {q : X₂ → ℝ}
     (hOpt : IsUniqueProductMaximizer W α p q) (ε : Ioo (0:ℝ) 1) :
     let T := finiteCovariance (macJoint p q W.transition) (infoDensity W p q)

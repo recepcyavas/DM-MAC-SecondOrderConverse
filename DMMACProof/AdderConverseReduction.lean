@@ -96,12 +96,12 @@ theorem normalized_smoothed_partition_entropy (H : ℕ → ℝ) (C : ℝ)
 
 /-- Theorem 3 follows from the actual smoothed cell distribution limit and
 the published local achievability and rectangle-selection inputs. -/
-theorem theoremThree_of_smoothed_cell_limit (T : Fin 3 → Y → ℝ) (hT : IsChannel T)
+theorem generalizedAdder_expansion_of_smoothed_cell_limit (T : Fin 3 → Y → ℝ) (hT : IsChannel T)
     (α : Set.Ioc (0:ℝ) 1) (p₁ p₂ : Bool → ℝ)
     (inner : ∀ ε, ScarlettLocalInnerBound (adderMAC T hT) ε)
     (tan : TanDiscrepancySelection) (source : VershyninSubgaussian.{0})
     (hlim : ∀ ε, SmoothedCellCharacteristicLimit (adderMAC T hT) α ε p₁ p₂) :
-    theoremThreeStatement T hT α p₁ p₂ := by
+    generalizedAdderExpansionStatement T hT α p₁ p₂ := by
   intro hRank hOpt hp₁ hp₂ ε
   obtain ⟨KH,KΦ,hKH,hKΦ,c,r,_,_,_,_,hgood⟩ :=
     adder_partA T hT hRank α ε hOpt hp₁ hp₂ (inner ε) tan source

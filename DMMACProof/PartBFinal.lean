@@ -18,7 +18,7 @@ variable {X₁ X₂ : Type*} {Y : Type u} [Fintype X₁] [Fintype X₂] [Fintype
 set_option maxHeartbeats 1200000 in
 /-- The actual Part B limit follows from the bilinear cutoff estimate and the
 two checked variance limits for the sequence from Part A. -/
-theorem lemmaTen_of_bilinear_cutoff (source : ScalarHansonWrightMGF.{u})
+theorem cell_characteristic_limit_of_bilinear_cutoff (source : ScalarHansonWrightMGF.{u})
     (hW : ∀ x y, 0 < W.transition x y) {p₁ : X₁ → ℝ} {p₂ : X₂ → ℝ}
     (hOpt : IsUniqueProductMaximizer W α p₁ p₂) (hGap : positiveGap W p₁ p₂)
     (hRank : outputRankCondition W p₁ p₂) (hTwo : twoUseCondition W p₁ p₂)
@@ -93,10 +93,10 @@ theorem lemmaTen_of_bilinear_cutoff (source : ScalarHansonWrightMGF.{u})
     have hD1 := (le_add_of_nonneg_right h0).trans (hk c r)
     simpa only [Real.norm_eq_abs,abs_of_nonneg hD0,
       abs_of_nonneg (by unfold rectDelta; positivity : 0 ≤ rectDelta (k+1))] using hD1
-  have hJlim := lemmaTen_interaction_variance_from_parts source hW c r P S hp₁ hp₂ hRank hTwo
+  have hJlim := cell_interaction_variance_limit_of_components source hW c r P S hp₁ hp₂ hRank hTwo
     u' hKH hKΦ hb hbad hD
-  have hNlim := lemmaTen_noise_cf hW c r P S hp₁ hp₂ u' hKΦ hb hbad'
-  apply lemmaTen_projection_of_component_limits hp₁ hp₂ c r P S u δ hδ hδlim
+  have hNlim := cell_noise_characteristic_approximation hW c r P S hp₁ hp₂ u' hKΦ hb hbad'
+  apply cell_projection_of_component_limits hp₁ hp₂ c r P S u δ hδ hδlim
   · exact (quadEval_eq_dotProduct_mulVec _ u).symm ▸ hJ
   · exact (quadEval_eq_dotProduct_mulVec _ u).symm ▸ hN
   · simp_rw [← rectNoiseCF_expect_retained] at hNlim

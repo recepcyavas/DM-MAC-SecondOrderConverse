@@ -69,7 +69,7 @@ private theorem erasure_coefficient_slack (δ : Ico (0:ℝ) 1) (ε : Ioo (0:ℝ)
 any coefficient strictly
 above the unit-weight expansion eventually exceeds the achievable RAC rate. -/
 theorem adderErase_RAC_upper (δ : Ico (0:ℝ) 1) (ε : Ioo (0:ℝ) 1)
-    (hExp : theoremThreeStatement (adderEraseRows δ) (adderEraseRows_isChannel δ)
+    (hExp : generalizedAdderExpansionStatement (adderEraseRows δ) (adderEraseRows_isChannel δ)
       sumRateWeight binaryUniform binaryUniform)
     (m₁ m₂ : ℕ → ℕ) (h₁ : ∀ k, 0 < m₁ k) (h₂ : ∀ k, 0 < m₂ k)
     (hBal : ∀ k, m₁ k ≤ m₂ k+1 ∧ m₂ k ≤ m₁ k+1)

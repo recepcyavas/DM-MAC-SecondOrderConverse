@@ -1,0 +1,363 @@
+{
+  "baseline": "ce075dd2816b7345532e190decf78ec458372203",
+  "modules": {
+    "DMMACProof.TheoremTwo": "DMMACProof.WeightedSumConverse",
+    "DMMACProof.TheoremThree": "DMMACProof.GeneralizedAdderExpansion"
+  },
+  "declarations": [
+    {
+      "before": "DMMAC.BinaryAdditive.propositionOne",
+      "after": "DMMAC.BinaryAdditive.binaryAdditive_converse_hypotheses",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Genericity.paperRemark",
+      "after": "DMMAC.Genericity.almostEvery_channel_satisfies_converse_hypotheses",
+      "axioms": [
+        "Classical.choice",
+        "DMMAC.Literature.deTeranDopico",
+        "DMMAC.Literature.hardtBoxProjection",
+        "DMMAC.Literature.hornCanonical",
+        "DMMAC.Literature.kroneckerRank",
+        "DMMAC.Literature.measurableMaximumCompact",
+        "DMMAC.Literature.mityaginOn",
+        "DMMAC.Literature.mityaginRegularPartial",
+        "DMMAC.Literature.parametricRegularValue",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Submission.CellIntegral.lemmaTwelve",
+      "after": "DMMAC.Submission.CellIntegral.exists_cell_pair_with_weak_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Submission.CellIntegral.theoremTwo",
+      "after": "DMMAC.Submission.CellIntegral.weightedSumRate_secondOrder_converse",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Submission.corollaryOne",
+      "after": "DMMAC.Submission.weightedSumRate_secondOrder_expansion",
+      "axioms": [
+        "Classical.choice",
+        "DMMAC.Literature.caffarelliTransport",
+        "DMMAC.Literature.chenCumulants",
+        "DMMAC.Literature.gaussianLipschitzConcentration",
+        "DMMAC.Literature.huaDensityCoupling",
+        "DMMAC.Literature.scalarHansonWrightMGF",
+        "DMMAC.Literature.scarlettLocal",
+        "DMMAC.Literature.tanSelection",
+        "DMMAC.Literature.vanHandelComparison",
+        "DMMAC.Literature.vershyninSubgaussian",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Submission.propositionFive",
+      "after": "DMMAC.Submission.adderExamples_fullSupport_and_expansion",
+      "axioms": [
+        "Classical.choice",
+        "DMMAC.Literature.caffarelliTransport",
+        "DMMAC.Literature.chenCumulants",
+        "DMMAC.Literature.gaussianLipschitzConcentration",
+        "DMMAC.Literature.hillionJohnsonThree",
+        "DMMAC.Literature.huaDensityCoupling",
+        "DMMAC.Literature.scalarHansonWrightMGF",
+        "DMMAC.Literature.scarlettLocal",
+        "DMMAC.Literature.tanSelection",
+        "DMMAC.Literature.vanHandelComparison",
+        "DMMAC.Literature.vershyninSubgaussian",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Submission.propositionFour",
+      "after": "DMMAC.Submission.dependentInputs_strict_secondOrder_gain",
+      "axioms": [
+        "Classical.choice",
+        "DMMAC.Literature.scarlettSumFace",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Submission.propositionThree",
+      "after": "DMMAC.Submission.exists_retained_rectangle",
+      "axioms": [
+        "Classical.choice",
+        "DMMAC.Literature.tanSelection",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Submission.propositionTwo",
+      "after": "DMMAC.Submission.iid_coefficient_le_constantComposition_eq_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Submission.theoremOne",
+      "after": "DMMAC.Submission.weightedSumRate_secondOrder_achievability",
+      "axioms": [
+        "Classical.choice",
+        "DMMAC.Literature.scarlettLocal",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Submission.theoremThree",
+      "after": "DMMAC.Submission.generalizedAdder_secondOrder_expansion",
+      "axioms": [
+        "Classical.choice",
+        "DMMAC.Literature.caffarelliTransport",
+        "DMMAC.Literature.chenCumulants",
+        "DMMAC.Literature.gaussianLipschitzConcentration",
+        "DMMAC.Literature.huaDensityCoupling",
+        "DMMAC.Literature.scalarHansonWrightMGF",
+        "DMMAC.Literature.scarlettLocal",
+        "DMMAC.Literature.tanSelection",
+        "DMMAC.Literature.vanHandelComparison",
+        "DMMAC.Literature.vershyninSubgaussian",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.Submission.theoremTwo",
+      "after": "DMMAC.Submission.weightedSumRate_secondOrder_converse",
+      "axioms": [
+        "Classical.choice",
+        "DMMAC.Literature.caffarelliTransport",
+        "DMMAC.Literature.chenCumulants",
+        "DMMAC.Literature.gaussianLipschitzConcentration",
+        "DMMAC.Literature.huaDensityCoupling",
+        "DMMAC.Literature.scalarHansonWrightMGF",
+        "DMMAC.Literature.scarlettLocal",
+        "DMMAC.Literature.tanSelection",
+        "DMMAC.Literature.vanHandelComparison",
+        "DMMAC.Literature.vershyninSubgaussian",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.dependentMACProposition",
+      "after": "DMMAC.dependentInputGainStatement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.dependentMAC_proposition",
+      "after": "DMMAC.dependentMAC_secondOrder_gain",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaEight",
+      "after": "DMMAC.input_offDiagonal_covariance_sublinear",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaEleven",
+      "after": "DMMAC.cell_reference_error_mean_square_vanishes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaFour",
+      "after": "DMMAC.exists_retained_codebook_partitions",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaSeven",
+      "after": "DMMAC.input_residuals_le_twoUse_output_residual",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaSix",
+      "after": "DMMAC.output_offDiagonal_covariance_sublinear",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaTen",
+      "after": "DMMAC.cell_characteristic_gaussian_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaTen_interaction_variance",
+      "after": "DMMAC.cell_interaction_variance_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaTen_interaction_variance_from_parts",
+      "after": "DMMAC.cell_interaction_variance_limit_of_components",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaTen_noise_cf",
+      "after": "DMMAC.cell_noise_characteristic_approximation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaTen_noise_variance",
+      "after": "DMMAC.cell_noise_variance_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaTen_of_bilinear_cutoff",
+      "after": "DMMAC.cell_characteristic_limit_of_bilinear_cutoff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaTen_projection_of_component_limits",
+      "after": "DMMAC.cell_projection_of_component_limits",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaTen_uniform_cell_interaction",
+      "after": "DMMAC.uniform_cell_interaction_gaussian_approximation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.lemmaTwelve",
+      "after": "DMMAC.exists_cell_pair_with_weak_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.smoothed_lemmaFour_of_mean_bounds",
+      "after": "DMMAC.smoothed_codebook_partitions_of_mean_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.theoremThree",
+      "after": "DMMAC.generalizedAdder_secondOrder_expansion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.theoremThreeStatement",
+      "after": "DMMAC.generalizedAdderExpansionStatement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.theoremThree_of_smoothed_cell_limit",
+      "after": "DMMAC.generalizedAdder_expansion_of_smoothed_cell_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.theoremTwo",
+      "after": "DMMAC.weightedSumRate_secondOrder_converse",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "before": "DMMAC.theoremTwoStatement",
+      "after": "DMMAC.weightedSumConverseStatement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

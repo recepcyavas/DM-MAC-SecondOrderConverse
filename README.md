@@ -24,24 +24,26 @@ To check the main converse alone, run
 lake build +DMMACProof.SubmissionConverse
 ```
 
-## Where to read the proofs
+## Proof declarations
 
-| Manuscript result | Lean declaration | File |
+The Lean names describe the mathematical results and stay the same when the paper is renumbered. The first column gives the numbering in manuscript v9.0.4. For existing imports and downstream proofs, the [rename map](verification/rename-map.json) lists each former module or declaration name alongside its replacement.
+
+| v9.0.4 result | Lean declaration | File |
 | --- | --- | --- |
-| Theorem 1, achievability | `DMMAC.Submission.theoremOne` | [SubmissionCodingLiterature.lean](DMMACProof/SubmissionCodingLiterature.lean) |
-| Theorem 2, converse for every weight in (0,1] | `DMMAC.Submission.theoremTwo` | [SubmissionConverse.lean](DMMACProof/SubmissionConverse.lean) |
-| Corollary 1, matching second-order expansion | `DMMAC.Submission.corollaryOne` | [SubmissionConverse.lean](DMMACProof/SubmissionConverse.lean) |
-| Proposition 1, binary additive-noise example | `DMMAC.BinaryAdditive.propositionOne` | [SubmissionBinary.lean](DMMACProof/SubmissionBinary.lean) |
-| Proposition 2, i.i.d. versus constant-composition coding and equality conditions | `DMMAC.Submission.propositionTwo` | [SubmissionIID.lean](DMMACProof/SubmissionIID.lean) |
-| Proposition 3, selection of message subsets | `DMMAC.Submission.propositionThree` | [SubmissionCodingLiterature.lean](DMMACProof/SubmissionCodingLiterature.lean) |
-| Proposition 4, dependence across channel uses | `DMMAC.Submission.propositionFour` | [SubmissionAdder.lean](DMMACProof/SubmissionAdder.lean) |
-| Theorem 3 and Proposition 5, generalized adders and both channel examples | `DMMAC.Submission.theoremThree`, `DMMAC.Submission.propositionFive` | [SubmissionAdder.lean](DMMACProof/SubmissionAdder.lean) |
+| Theorem 1, achievability | `DMMAC.Submission.weightedSumRate_secondOrder_achievability` | [SubmissionCodingLiterature.lean](DMMACProof/SubmissionCodingLiterature.lean) |
+| Theorem 2, converse for every weight in (0,1] | `DMMAC.Submission.weightedSumRate_secondOrder_converse` | [SubmissionConverse.lean](DMMACProof/SubmissionConverse.lean) |
+| Corollary 1, matching second-order expansion | `DMMAC.Submission.weightedSumRate_secondOrder_expansion` | [SubmissionConverse.lean](DMMACProof/SubmissionConverse.lean) |
+| Proposition 1, binary additive-noise example | `DMMAC.BinaryAdditive.binaryAdditive_converse_hypotheses` | [SubmissionBinary.lean](DMMACProof/SubmissionBinary.lean) |
+| Proposition 2, i.i.d. versus constant-composition coding and equality conditions | `DMMAC.Submission.iid_coefficient_le_constantComposition_eq_iff` | [SubmissionIID.lean](DMMACProof/SubmissionIID.lean) |
+| Proposition 3, selection of message subsets | `DMMAC.Submission.exists_retained_rectangle` | [SubmissionCodingLiterature.lean](DMMACProof/SubmissionCodingLiterature.lean) |
+| Proposition 4, dependence across channel uses | `DMMAC.Submission.dependentInputs_strict_secondOrder_gain` | [SubmissionAdder.lean](DMMACProof/SubmissionAdder.lean) |
+| Theorem 3 and Proposition 5, generalized adders and both channel examples | `DMMAC.Submission.generalizedAdder_secondOrder_expansion`, `DMMAC.Submission.adderExamples_fullSupport_and_expansion` | [SubmissionAdder.lean](DMMACProof/SubmissionAdder.lean) |
 
 The code uses positive blocklengths `n = k + 1`, natural logarithms, deterministic encoders and decoder, and average error under independent uniform messages. The theorem declarations specify their hypotheses on the channel, maximizing input distribution, weight and error probability. The equality in Corollary 1 means that after subtracting the first- and second-order terms, the remaining term is little-o of the square root of the blocklength.
 
 Theorem 2 uses the Gaussian integral in Lemma 12 to select one pair of cells for all characteristic-function arguments. The scalar upper bound and its strictness at positive-definite dispersion are proved in Section II-D. For the asymmetric channel following Proposition 2, Lean verifies the optimizer, the channel conditions and strict inequality for every admissible error probability. [Cell selection](DMMACProof/SubmissionCellIntegral.lean) · [Scalar bound](DMMACProof/SubmissionScalarBound.lean) · [Asymmetric example](DMMACProof/SubmissionAsymmetricExample.lean)
 
-For Section V, the fixed-floor reference estimates include the divergence of the original retained output law. The operational proof of Theorem 3 uses a mixture-smoothed reference in the Gaussian approximation and final testing step. [Fixed-floor bounds](DMMACProof/SubmissionAdderFloorApplication.lean) · [Generalized-adder expansion](DMMACProof/TheoremThree.lean)
+For Section V, the fixed-floor reference estimates include the divergence of the original retained output law. The operational proof of Theorem 3 uses a mixture-smoothed reference in the Gaussian approximation and final testing step. [Fixed-floor bounds](DMMACProof/SubmissionAdderFloorApplication.lean) · [Generalized-adder expansion](DMMACProof/GeneralizedAdderExpansion.lean)
 
 To reproduce the four decimal approximations for the asymmetric example, run `python checks/asymmetric_coefficients.py` with Python 3. The script uses the Python standard library and compares two quadrature orders. [Numerical calculation](checks/asymmetric_coefficients.py)
 
@@ -49,7 +51,7 @@ To reproduce the four decimal approximations for the asymmetric example, run `py
 
 For each fixed weight $0<\alpha\leq 1$, suppose $|\mathcal Y|\geq |\mathcal X_1|+|\mathcal X_2|-1$. Outside a Lebesgue-null set of channel matrices, every maximizing product input that gives both users positive corner rates is the unique maximizer. The channel is strictly positive and satisfies the information-gap, stacked-rank, and two-use identifiability conditions of Theorem 2. Lebesgue measure is taken in the free coordinates of the stochastic rows. The exceptional set may depend on the weight and is chosen before the input distribution or its support.
 
-The declaration `DMMAC.Genericity.paperRemark` states the manuscript remark. `DMMAC.Genericity.sharpAlphabet` proves the theorem from the separate sharp-alphabet note, and `below_threshold_rank_impossible` proves necessity of the alphabet threshold for the stacked rank. The proof covers boundary input distributions. [Lean statements and proof](DMMACProof/SubmissionAlphabetThreshold.lean)
+The declaration `DMMAC.Genericity.almostEvery_channel_satisfies_converse_hypotheses` states the manuscript remark. `DMMAC.Genericity.sharpAlphabet` proves the theorem from the separate sharp-alphabet note, and `below_threshold_rank_impossible` proves necessity of the alphabet threshold for the stacked rank. The proof covers boundary input distributions. [Lean statements and proof](DMMACProof/SubmissionAlphabetThreshold.lean)
 
 | Component | Lean source |
 | --- | --- |
@@ -64,7 +66,7 @@ To compile the almost-everywhere theorem and all its dependencies, run
 lake build +DMMACProof.SubmissionAlphabetThreshold
 ```
 
-The full source set passed the Windows build and axiom audit for **5,407 declarations in 398 modules**. The audit prints the literature assumptions for both `sharpAlphabet` and `paperRemark`. The verification record distinguishes this full-source check from the earlier 318-module release checks. [Verification record](verification/RESULTS.md) · [Axiom inventory](verification/axioms.txt)
+The full source set passed the Windows build and axiom audit for **5,407 declarations in 398 modules**. The audit prints the literature assumptions for both `sharpAlphabet` and `almostEvery_channel_satisfies_converse_hypotheses`. The verification record distinguishes this full-source check from the earlier 318-module release checks. [Pre-rename verification record](verification/RESULTS.md) · [Axiom inventory](verification/axioms.txt)
 
 ## Dependencies
 

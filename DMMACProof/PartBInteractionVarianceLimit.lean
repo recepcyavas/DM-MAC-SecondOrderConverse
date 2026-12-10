@@ -104,7 +104,7 @@ variable {W : Channel X₁ X₂ Y} {ε : Set.Ioo (0:ℝ) 1} {α : Set.Ioc (0:ℝ
 
 /-- The averaged variance conclusion of Lemma 10. The negligible input energy
 is the conclusion of Lemma 8; the position and partition bounds are from Part A. -/
-theorem lemmaTen_interaction_variance (hW : ∀ x y, 0 < W.transition x y)
+theorem cell_interaction_variance_limit (hW : ∀ x y, 0 < W.transition x y)
     (c : OptimalCodeSequence W ε α) (r : RectangleSequence c)
     (P : ∀ k, Finpartition (univ : Finset (r k).first))
     (S : ∀ k, Finpartition (univ : Finset (r k).second))

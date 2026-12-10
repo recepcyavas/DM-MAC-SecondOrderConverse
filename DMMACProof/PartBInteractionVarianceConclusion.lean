@@ -41,7 +41,7 @@ variable {W : Channel X₁ X₂ Y} {ε : Set.Ioo (0:ℝ) 1} {α : Set.Ioc (0:ℝ
 set_option maxHeartbeats 1000000 in
 /-- The actual variance limit for a retained optimizer and its good cell
 partitions, using the earlier output and input correlation theorem. -/
-theorem lemmaTen_interaction_variance_from_parts (source : ScalarHansonWrightMGF.{u})
+theorem cell_interaction_variance_limit_of_components (source : ScalarHansonWrightMGF.{u})
     (hW : ∀ x y, 0 < W.transition x y)
     (c : OptimalCodeSequence W ε α) (r : RectangleSequence c)
     (P : ∀ k, Finpartition (univ : Finset (r k).first))
@@ -65,11 +65,11 @@ theorem lemmaTen_interaction_variance_from_parts (source : ScalarHansonWrightMGF
       (retainedPairTags (P k) (S k))) (fun l =>
       |interactionCellVariance W (c.code k) l.1.val l.2.val u -
         interactionDirectionalDispersion W p₀ q₀ u|)) atTop (𝓝 0) := by
-  apply lemmaTen_interaction_variance hW c r P S hp₀ hq₀ u hKΦ hb
+  apply cell_interaction_variance_limit hW c r P S hp₀ hq₀ u hKΦ hb
   · intro ρ hρ
     exact rectDelta_bigO_normalized (fun _ => Nat.cast_nonneg _) (hbad ρ hρ)
   · obtain ⟨KD,hKD,hD'⟩ := eventually_le_rectDelta hD
-    obtain ⟨ρ,hρ,H⟩ := lemmaEight (X₁ := X₁) (X₂ := X₂) (Y := Y) source W hp₀ hq₀
+    obtain ⟨ρ,hρ,H⟩ := input_offDiagonal_covariance_sublinear (X₁ := X₁) (X₂ := X₂) (Y := Y) source W hp₀ hq₀
       hRank hTwo hW (sub_pos.mpr ε.property.2) hKD hKH hKΦ
     obtain ⟨K_B,hK_B,hbad'⟩ := eventually_le_rectDelta (hbad (ρ/2) (half_pos hρ))
     obtain ⟨f,hf,hE⟩ := H K_B hK_B

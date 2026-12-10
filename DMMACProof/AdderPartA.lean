@@ -68,7 +68,7 @@ theorem adder_partA (T : Fin 3 → Y → ℝ) (hT : InfoTheory.IsChannel T) (hRa
   obtain ⟨g,_,hg,_⟩ := adder_readouts hT hRank
   have hgap := adder_positiveGap hT hRank hs.first_pmf hs.second_pmf hf₁ hf₂
   have hmean := adder_uniform_codebook_means g hg hs hgap hf₁ hf₂ inner
-  obtain ⟨KH,KΦ,hKH,hKΦ,hpart⟩ := smoothed_lemmaFour_of_mean_bounds hs.first_pmf hs.second_pmf
+  obtain ⟨KH,KΦ,hKH,hKΦ,hpart⟩ := smoothed_codebook_partitions_of_mean_bounds hs.first_pmf hs.second_pmf
     hf₁ hf₂ source hmean
   obtain ⟨c⟩ := exists_optimalCodeSequence W ε α
   obtain ⟨r⟩ := exists_rectangleSequence c tan

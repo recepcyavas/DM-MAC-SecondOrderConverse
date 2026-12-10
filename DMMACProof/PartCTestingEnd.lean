@@ -38,7 +38,7 @@ theorem partC_converseUpper
             charFun (multivariateGaussian 0 (dispersion W p₁ p₂)) u‖)) atTop (𝓝 0)) :
     converseUpper W ε α p₁ p₂ := by
   exact converseUpper_of_selected_cells hW p₁ p₂ c r P S
-    (lemmaTwelve hW c r P S KH KΦ ⟨multivariateGaussian 0 (dispersion W p₁ p₂), inferInstance⟩ hb hcf)
+    (exists_cell_pair_with_weak_limit hW c r P S KH KΦ ⟨multivariateGaussian 0 (dispersion W p₁ p₂), inferInstance⟩ hb hcf)
 
 end
 end DMMAC

@@ -16,7 +16,7 @@ variable {X₁ X₂ : Type*} {Y : Type u} [Fintype X₁] [Fintype X₂] [Fintype
 set_option maxHeartbeats 1000000 in
 /-- Given the divergence scale and the Part A partitions, one majorant works for
 all eligible codes and is little-o of the blocklength. -/
-theorem lemmaSix (source : ScalarHansonWrightMGF.{u})
+theorem output_offDiagonal_covariance_sublinear (source : ScalarHansonWrightMGF.{u})
     {p₀ KD KH KΦ : ℝ} (hp₀ : 0 < p₀) (hKD : 0 ≤ KD) (hKH : 0 ≤ KH) (hKΦ : 0 ≤ KΦ) :
     ∃ f : ℕ → ℝ, Tendsto (fun n => f n / (n:ℝ)) atTop (𝓝 0) ∧
     ∀ᶠ n : ℕ in atTop,

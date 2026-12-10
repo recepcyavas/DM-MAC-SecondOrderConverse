@@ -30,7 +30,7 @@ variable {X₁ X₂ Y : Type*} [Fintype X₁] [Fintype X₂] [Fintype Y]
   [Nonempty X₁] [Nonempty X₂] [Nonempty Y]
 
 /-- Theorem 1 under the standing optimizer assumption in Section II-B of v9.0.4. -/
-theorem theoremOne (W : Channel X₁ X₂ Y) (α : Set.Ioc (0:ℝ) 1)
+theorem weightedSumRate_secondOrder_achievability (W : Channel X₁ X₂ Y) (α : Set.Ioc (0:ℝ) 1)
     {p₁ : X₁ → ℝ} {p₂ : X₂ → ℝ} (hp : IsUniqueProductMaximizer W α p₁ p₂)
     (hgap : positiveGap W p₁ p₂) (ε : Set.Ioo (0:ℝ) 1) :
     ∃ r : ℕ → ℝ, r =o[atTop] sqrtBlock ∧ ∀ᶠ k in atTop,
@@ -42,7 +42,7 @@ theorem theoremOne (W : Channel X₁ X₂ Y) (α : Set.Ioc (0:ℝ) 1)
 /-- Proposition 3. Apply the published finite-table selection to the success
 probabilities of this particular code. The rectangle contains the size,
 success-probability and product-test estimates. -/
-theorem propositionThree (W : Channel X₁ X₂ Y) {n M₁ M₂ : ℕ}
+theorem exists_retained_rectangle (W : Channel X₁ X₂ Y) {n M₁ M₂ : ℕ}
     (c : Code X₁ X₂ Y n M₁ M₂) {ε η : ℝ} (hc : IsCode W ε c)
     (hη₀ : 0 < η) (hη₁ : η < 1) : Nonempty (SelectedRectangle W c ε η) :=
   rectangular_subcode_of_tan W c hc hη₀ hη₁ Literature.tanSelection

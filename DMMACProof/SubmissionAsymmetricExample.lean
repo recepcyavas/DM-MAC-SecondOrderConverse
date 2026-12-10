@@ -377,7 +377,7 @@ theorem strict_for_every_error (ε : Set.Ioo (0:ℝ) 1) :
     ring
   have hpos : 0 < finiteCovariance optimum second 0 0 := by
     rw [hsec]; exact mul_pos (mul_pos mass_range.1 (sub_pos.mpr mass_range.2)) (sq_pos_of_pos delta_pos)
-  obtain ⟨hle,heq⟩ := Submission.propositionTwo channel weight optimizer ε
+  obtain ⟨hle,heq⟩ := Submission.iid_coefficient_le_constantComposition_eq_iff channel weight optimizer ε
   apply lt_of_le_of_ne hle
   intro h
   rcases heq.1 h with hw | hv

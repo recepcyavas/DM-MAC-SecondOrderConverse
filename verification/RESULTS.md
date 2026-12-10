@@ -1,5 +1,7 @@
 # Verification record for DM-MAC v9.0.4
 
+This archived record uses the declaration names in the [pre-rename source tree](https://github.com/recepcyavas/DM-MAC-SecondOrderConverse/tree/ce075dd2816b7345532e190decf78ec458372203). The [rename map](rename-map.json) gives the current names.
+
 The complete local project passed Lean 4.36.0 on Windows. The project contains 398 library modules, the root import file and the audit file. These 400 Lean sources have 52,555 lines including comments and blank lines. The source inventory in `Verify.lean` confirms that the root imports every project module.
 
 | Check | Result | Elapsed |

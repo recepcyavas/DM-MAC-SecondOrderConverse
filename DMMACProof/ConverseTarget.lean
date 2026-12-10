@@ -2,7 +2,7 @@ import DMMACProof.SecondOrderOrder
 import DMMACProof.ConverseChannel
 
 /-! Statement of Theorem 2 and the opening reduction in Section III.
-`theoremTwoStatement` is a proof target. The reductions below do not assert it. -/
+`weightedSumConverseStatement` is a proof target. The reductions below do not assert it. -/
 namespace DMMAC
 open InfoTheory Asymptotics Filter Topology
 
@@ -17,7 +17,7 @@ def converseUpper (W : Channel X₁ X₂ Y) (ε : Set.Ioo (0:ℝ) 1)
 
 /-- Equations (26)–(29), with the paper's error probability quantified after
 the fixed channel and weight. No proof of this target is imported. -/
-def theoremTwoStatement (W : Channel X₁ X₂ Y) (α : Set.Ioc (0:ℝ) 1)
+def weightedSumConverseStatement (W : Channel X₁ X₂ Y) (α : Set.Ioc (0:ℝ) 1)
     (p₁ : X₁ → ℝ) (p₂ : X₂ → ℝ) : Prop :=
   (∀ x y, 0 < W.transition x y) → IsUniqueProductMaximizer W α p₁ p₂ →
   positiveGap W p₁ p₂ → outputRankCondition W p₁ p₂ → twoUseCondition W p₁ p₂ →

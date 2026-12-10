@@ -48,7 +48,7 @@ theorem cell_input_output_energy (W : Channel X₁ X₂ Y) {p₁ : X₁ → ℝ}
         r < pmfL2Distance (cellSymbolPMF l.2.val (fun j => c.enc₂ j.val) t) p₂
       quadFrobSq (offBlock K₁)+quadFrobSq (offBlock K₂) ≤
         b*quadFrobSq (outputOffCov W c A B P S l) + 8*β*bad.card := by
-  obtain ⟨r,hr,b,hb,H⟩ := lemmaSeven W h₁ h₂ hRank hTwo
+  obtain ⟨r,hr,b,hb,H⟩ := input_residuals_le_twoUse_output_residual W h₁ h₂ hRank hTwo
   refine ⟨r,hr,b,hb,?_⟩
   intro n M₁ M₂ c A B hA hB P S l β hβ hc₁ hc₂ K₁ K₂ bad
   let F := outputOffCov W c A B P S l

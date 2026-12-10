@@ -84,7 +84,7 @@ variable {Y : Type*} [Fintype Y] [Nonempty X₁] [Nonempty X₂] [Nonempty Y]
 
 set_option maxHeartbeats 1200000 in
 /-- The uniform error bound for the actual cell laws of a retained sequence. -/
-theorem lemmaTen_uniform_cell_interaction
+theorem uniform_cell_interaction_gaussian_approximation
     (comp : VanHandelGaussianComparison.{u,0}) (hua : HuaGaussianDensityCoupling.{u,0})
     (tr : CaffarelliGaussianTransport.{u}) (conc : GaussianLipschitzConcentration.{u})
     (chen : ChenGaussianCumulantBound.{u}) (hW : ∀ x y, 0 < W.transition x y)

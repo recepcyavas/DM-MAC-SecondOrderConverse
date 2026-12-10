@@ -269,7 +269,7 @@ theorem cellReference_error_rate_tendsto_zero (W : Channel X₁ X₂ Y) (KΦ : �
 
 /-- Lemma 11, as a common vanishing upper bound for both coordinates on every
 eligible retained rectangle and pair of partitions. -/
-theorem lemmaEleven (W : Channel X₁ X₂ Y) (hW : ∀ x y, 0 < W.transition x y) (KH KΦ : ℝ) :
+theorem cell_reference_error_mean_square_vanishes (W : Channel X₁ X₂ Y) (hW : ∀ x y, 0 < W.transition x y) (KH KΦ : ℝ) :
     ∃ f : ℕ → ℝ, Tendsto f atTop (𝓝 0) ∧
     ∀ᶠ n : ℕ in atTop,
       ∀ {M₁ M₂ : ℕ} (c : Code X₁ X₂ Y n M₁ M₂)

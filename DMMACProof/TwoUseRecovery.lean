@@ -68,7 +68,7 @@ private theorem twoUseOutput_continuous (W : Channel X₁ X₂ Y) :
         ((continuous_apply (b,b')).comp continuous_snd)).mul continuous_const).mul continuous_const
 
 /-- Lemma 7 in the squared coordinate norms of the paper. -/
-theorem lemmaSeven (W : Channel X₁ X₂ Y) {p : X₁ → ℝ} {q : X₂ → ℝ}
+theorem input_residuals_le_twoUse_output_residual (W : Channel X₁ X₂ Y) {p : X₁ → ℝ} {q : X₂ → ℝ}
     (hp : IsPMF p) (hq : IsPMF q) (hrank : outputRankCondition W p q)
     (htwo : twoUseCondition W p q) :
     ∃ r > 0, ∃ c > 0, ∀ (j₁ : X₁ × X₁ → ℝ) (j₂ : X₂ × X₂ → ℝ),

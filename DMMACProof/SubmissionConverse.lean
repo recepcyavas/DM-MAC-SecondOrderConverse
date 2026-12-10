@@ -18,13 +18,13 @@ variable {X₁ X₂ : Type u} {Y : Type v} [Fintype X₁] [Fintype X₂] [Fintyp
 /-- Section III, Parts A–D. Strictly positive transitions, the unique maximizing
 product law, the gap, the stacked rank and two-use identifiability imply the
 upper expansion throughout `0 < α ≤ 1`, at every fixed admissible error. -/
-theorem theoremTwo (W : Channel X₁ X₂ Y) (α : Set.Ioc (0 : ℝ) 1)
+theorem weightedSumRate_secondOrder_converse (W : Channel X₁ X₂ Y) (α : Set.Ioc (0 : ℝ) 1)
     {p₁ : X₁ → ℝ} {p₂ : X₂ → ℝ}
     (hW : ∀ x y, 0 < W.transition x y)
     (hOpt : IsUniqueProductMaximizer W α p₁ p₂) (hGap : positiveGap W p₁ p₂)
     (hRank : outputRankCondition W p₁ p₂) (hTwo : twoUseCondition W p₁ p₂)
     (ε : Set.Ioo (0 : ℝ) 1) : converseUpper W ε α p₁ p₂ :=
-  DMMAC.Submission.CellIntegral.theoremTwo W α p₁ p₂ (Literature.scarlettLocal W)
+  DMMAC.Submission.CellIntegral.weightedSumRate_secondOrder_converse W α p₁ p₂ (Literature.scarlettLocal W)
     Literature.tanSelection Literature.vershyninSubgaussian Literature.scalarHansonWrightMGF
     Literature.vanHandelComparison Literature.huaDensityCoupling Literature.caffarelliTransport
     Literature.gaussianLipschitzConcentration Literature.chenCumulants
@@ -32,7 +32,7 @@ theorem theoremTwo (W : Channel X₁ X₂ Y) (α : Set.Ioc (0 : ℝ) 1)
 
 /-- Corollary 1. The normalized remainder tends to zero. Index `k` denotes
 the positive blocklength `n = k+1`, as in the definition of `converseUpper`. -/
-theorem corollaryOne (W : Channel X₁ X₂ Y) (α : Set.Ioc (0 : ℝ) 1)
+theorem weightedSumRate_secondOrder_expansion (W : Channel X₁ X₂ Y) (α : Set.Ioc (0 : ℝ) 1)
     {p₁ : X₁ → ℝ} {p₂ : X₂ → ℝ}
     (hW : ∀ x y, 0 < W.transition x y)
     (hOpt : IsUniqueProductMaximizer W α p₁ p₂) (hGap : positiveGap W p₁ p₂)
@@ -42,7 +42,7 @@ theorem corollaryOne (W : Channel X₁ X₂ Y) (α : Set.Ioc (0 : ℝ) 1)
       blockLengthReal k * weightedCapacity W α -
       sqrtBlock k * gaussianCoefficient (dispersion W p₁ p₂) ε α) =o[atTop] sqrtBlock :=
   expansion_of_upper W ε α hOpt hGap (Literature.scarlettLocal W ε)
-    (theoremTwo W α hW hOpt hGap hRank hTwo ε)
+    (weightedSumRate_secondOrder_converse W α hW hOpt hGap hRank hTwo ε)
 
 /-- Equation (B1) of v9.0.4, including zero variance and boundary maximizers. -/
 theorem sumCoefficient (W : Channel X₁ X₂ Y) (α : Set.Ioc (0:ℝ) 1)
@@ -66,7 +66,7 @@ theorem sumRateExpansion (W : Channel X₁ X₂ Y) (α : Set.Ioc (0 : ℝ) 1)
       blockLengthReal k * weightedCapacity W α -
       sqrtBlock k * (-Real.sqrt (InfoTheory.variance (InfoTheory.macJoint p q W.transition)
         (fun z => infoDensity W p q z 1)) * normalTailInv ε)) =o[atTop] sqrtBlock := by
-  simpa only [sumCoefficient W α hOpt hα ε] using corollaryOne W α hW hOpt hGap hRank hTwo ε
+  simpa only [sumCoefficient W α hOpt hα ε] using weightedSumRate_secondOrder_expansion W α hW hOpt hGap hRank hTwo ε
 
 end DMMAC.Submission
 

@@ -30,7 +30,7 @@ def RetainedPartitionPair {n M₁ M₂ : ℕ} (W : Channel X₁ X₂ Y) (c : Cod
 
 /-- Lemma 4. Both entropy/mean constants and the blocklength cutoff precede
 the choice of the optimizing codes and their selected rectangles. -/
-theorem lemmaFour (hW : ∀ x y, 0 < W.transition x y) {s₁ : X₁ → ℝ} {s₂ : X₂ → ℝ}
+theorem exists_retained_codebook_partitions (hW : ∀ x y, 0 < W.transition x y) {s₁ : X₁ → ℝ} {s₂ : X₂ → ℝ}
     (hs : IsUniqueProductMaximizer W α s₁ s₂) (hg : positiveGap W s₁ s₂)
     (hr : outputRankCondition W s₁ s₂) (inner : ScarlettLocalInnerBound W ε)
     (source : VershyninSubgaussian.{0}) :
@@ -92,7 +92,7 @@ theorem partA (W : Channel X₁ X₂ Y) (α : Set.Ioc (0:ℝ) 1) (ε : Set.Ioo (
         (fun k => ((badPositions s₁ s₂ (rectInput₁ (c.code k) (r k).first)
           (rectInput₂ (c.code k) (r k).second) ρ).card : ℝ)) =O[atTop] (fun k => rectDelta (k+1))) ∧
       ∀ᶠ k : ℕ in atTop, RetainedPartitionPair W (c.code k) (r k).first (r k).second KH KΦ := by
-  obtain ⟨KH,KΦ,hH,hΦ,hgood⟩ := lemmaFour hW hs hg hr inner source
+  obtain ⟨KH,KΦ,hH,hΦ,hgood⟩ := exists_retained_codebook_partitions hW hs hg hr inner source
   obtain ⟨c,r,h₁,h₂,hD,hbad,_⟩ := converse_opening.{0} W α ε hW hs hg hr inner tan
   exact ⟨KH,KΦ,hH,hΦ,c,r,h₁,h₂,hD,hbad,hgood.mono fun _ h => h c r⟩
 

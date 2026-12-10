@@ -51,7 +51,7 @@ import DMMACProof.PartBNoiseVarianceCF
 import DMMACProof.BilinearSequenceFromLiterature
 import DMMACProof.ConversePartsABC
 import DMMACProof.UniformBilinearForm
-import DMMACProof.TheoremTwo
+import DMMACProof.WeightedSumConverse
 import DMMACProof.DependentMACCapacity
 import DMMACProof.DependentPairMoments
 import DMMACProof.DependentMACLimits
@@ -84,7 +84,7 @@ import DMMACProof.AdderFixedGaussian
 import DMMACProof.AdderLinearApproximation
 import DMMACProof.AdderDependentExample
 import DMMACProof.BinaryInteractionApproximationBounds
-import DMMACProof.TheoremThree
+import DMMACProof.GeneralizedAdderExpansion
 import DMMACProof.AdderRACLimit
 import DMMACProof.SubmissionConverse
 import DMMACProof.SubmissionBinary

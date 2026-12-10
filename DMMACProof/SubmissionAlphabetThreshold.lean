@@ -78,7 +78,7 @@ theorem sharpAlphabet (A B O : Type*) [Fintype A] [Fintype B] [Fintype O]
 
 /-- The sentence after Theorem 2 for arbitrary finite nonempty inputs. If one
 input alphabet is a singleton, the two strictly positive corner rates cannot occur. -/
-theorem paperRemark (α : Set.Ioc (0:ℝ) 1)
+theorem almostEvery_channel_satisfies_converse_hypotheses (α : Set.Ioc (0:ℝ) 1)
     (hsize : Fintype.card A + Fintype.card B - 1 ≤ Fintype.card (Option O)) :
     ∀ᵐ x : Coordinates A B O ∂volume, ∀ hx : valid x, ∀ p q,
       PositiveCornerMaximizer (channel x hx) α p q →

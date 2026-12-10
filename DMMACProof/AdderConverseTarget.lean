@@ -10,7 +10,7 @@ variable {Y : Type*} [Fintype Y] [Nonempty Y]
 
 /-- The statement of Theorem 3, including all admissible positive weights
 and all error probabilities strictly between zero and one. -/
-def theoremThreeStatement (T : Fin 3 → Y → ℝ) (hT : IsChannel T)
+def generalizedAdderExpansionStatement (T : Fin 3 → Y → ℝ) (hT : IsChannel T)
     (α : Set.Ioc (0 : ℝ) 1) (p₁ p₂ : Bool → ℝ) : Prop :=
   AdderRowRank T →
   IsUniqueProductMaximizer (adderMAC T hT) α p₁ p₂ →

@@ -16,7 +16,7 @@ set_option maxHeartbeats 1200000 in
 /-- One radius is fixed by the two-use inverse. For each bound on the number of
 positions outside its half-radius, the two off-diagonal input energies have
 a common sublinear majorant. -/
-theorem lemmaEight (source : ScalarHansonWrightMGF.{u}) (W : Channel X₁ X₂ Y)
+theorem input_offDiagonal_covariance_sublinear (source : ScalarHansonWrightMGF.{u}) (W : Channel X₁ X₂ Y)
     {p₁ : X₁ → ℝ} {p₂ : X₂ → ℝ} (hp₁ : IsPMF p₁) (hp₂ : IsPMF p₂)
     (hRank : outputRankCondition W p₁ p₂) (hTwo : twoUseCondition W p₁ p₂)
     (hW : ∀ x y, 0 < W.transition x y)
@@ -37,7 +37,7 @@ theorem lemmaEight (source : ScalarHansonWrightMGF.{u}) (W : Channel X₁ X₂ Y
         (expect μ (fun z => cellInputEnergy (P.part z.1.1) (fun i => c.enc₁ i.val) (rectInput₁ c A))) +
           (expect μ (fun z => cellInputEnergy (S.part z.1.2) (fun j => c.enc₂ j.val) (rectInput₂ c B))) ≤ f n := by
   obtain ⟨r,hr,b,hb,H⟩ := inputCorrelation_finite W hp₁ hp₂ hRank hTwo
-  obtain ⟨F,hF,Fb⟩ := lemmaSix (X₁ := X₁) (X₂ := X₂) (Y := Y) source hp₀ hKD hKH hKΦ
+  obtain ⟨F,hF,Fb⟩ := output_offDiagonal_covariance_sublinear (X₁ := X₁) (X₂ := X₂) (Y := Y) source hp₀ hKD hKH hKΦ
   refine ⟨r,hr,?_⟩
   intro KB hKB
   let C := 8*(KB+(4/r^2)*(2*KΦ/p₀))+16/p₀

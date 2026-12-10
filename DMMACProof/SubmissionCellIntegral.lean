@@ -395,7 +395,7 @@ variable {X₁ X₂ : Type u} {Y : Type v} [Fintype X₁] [Fintype X₂] [Fintyp
 Lemma 10 supplies pointwise characteristic functions and the interaction
 variance part supplies the two coordinate tests. Lemma 11 supplies the
 remaining squared reference error. -/
-theorem lemmaTwelve (source : ScalarHansonWrightMGF.{v}) (hW : ∀ a y,0<W.transition a y)
+theorem exists_cell_pair_with_weak_limit (source : ScalarHansonWrightMGF.{v}) (hW : ∀ a y,0<W.transition a y)
     (hp₀ : IsPMF p₀) (hq₀ : IsPMF q₀) (hRank : outputRankCondition W p₀ q₀)
     (hTwo : twoUseCondition W p₀ q₀) (hB : PartBCharacteristicLimit W ε α p₀ q₀)
     (c : OptimalCodeSequence W ε α) (r : RectangleSequence c)
@@ -444,7 +444,7 @@ theorem lemmaTwelve (source : ScalarHansonWrightMGF.{v}) (hW : ∀ a y,0<W.trans
     (fun z => sum_nonneg (fun j _ => sq_nonneg _))
   have hG₀ k l : 0≤G k l := add_nonneg (sum_nonneg (fun j _ => abs_nonneg _)) (hR₀ k l)
   have hR : Tendsto (fun k => expect (p k) (R k)) atTop (𝓝 0) := by
-    obtain ⟨f,hf,hlarge⟩ := DMMAC.lemmaEleven W hW KH KΦ
+    obtain ⟨f,hf,hlarge⟩ := DMMAC.cell_reference_error_mean_square_vanishes W hW KH KΦ
     apply tendsto_of_tendsto_of_tendsto_of_le_of_le' tendsto_const_nhds (hf.comp (tendsto_add_atTop_nat 1))
     · exact Eventually.of_forall fun k => expect_nonneg (hp k).nonneg (hR₀ k)
     · filter_upwards [hb,(tendsto_add_atTop_nat 1).eventually hlarge] with k hk hbig
@@ -459,7 +459,7 @@ theorem lemmaTwelve (source : ScalarHansonWrightMGF.{v}) (hW : ∀ a y,0<W.trans
       rw [he]
       exact hbig (c.code k) (r k).first_nonempty (r k).second_nonempty (P k) (S k) hk.1 hk.2
   have hV (j : Fin 2) : Tendsto (fun k => expect (p k) (fun l => |V k l j-v j|)) atTop (𝓝 0) :=
-    lemmaTen_interaction_variance_from_parts source hW c r P S hp₀ hq₀ hRank hTwo (Pi.single j 1)
+    cell_interaction_variance_limit_of_components source hW c r P S hp₀ hq₀ hRank hTwo (Pi.single j 1)
       hKH hKΦ hb hbad hD
   have hG : Tendsto (fun k => expect (p k) (G k)) atTop (𝓝 0) := by
     have he k : expect (p k) (G k) = (expect (p k) (fun l => |V k l 0-v 0|) +
@@ -567,20 +567,20 @@ theorem converse (source : ScalarHansonWrightMGF.{v}) (hW : ∀ a y, 0<W.transit
     rw [Real.norm_eq_abs,abs_of_nonneg (add_nonneg hD₀ hdef)] at hk
     exact (le_add_of_nonneg_right hdef).trans hk
   exact converseUpper_of_selected_cells hW p₀ q₀ c r P S
-    (lemmaTwelve source hW hOpt.first_pmf hOpt.second_pmf hRank hTwo hB c r P S KH KΦ hKH hKΦ hb hbad hD)
+    (exists_cell_pair_with_weak_limit source hW hOpt.first_pmf hOpt.second_pmf hRank hTwo hB c r P S KH KΦ hKH hKΦ hb hbad hD)
 
 /-- Same parameter and conclusion types as the previous Theorem 2 entry
 point, with Lemma 12's integrated characteristic-function selector. -/
-theorem theoremTwo (W : Channel X₁ X₂ Y) (α : Ioc (0:ℝ) 1)
+theorem weightedSumRate_secondOrder_converse (W : Channel X₁ X₂ Y) (α : Ioc (0:ℝ) 1)
     (p₁ : X₁ → ℝ) (p₂ : X₂ → ℝ)
     (inner : ∀ ε, ScarlettLocalInnerBound W ε) (tan : TanDiscrepancySelection)
     (subGauss : VershyninSubgaussian.{0}) (source : ScalarHansonWrightMGF.{v})
     (comp : VanHandelGaussianComparison.{u,0}) (hua : HuaGaussianDensityCoupling.{u,0})
     (tr : CaffarelliGaussianTransport.{u}) (conc : GaussianLipschitzConcentration.{u})
-    (chen : ChenGaussianCumulantBound.{u}) : theoremTwoStatement W α p₁ p₂ := by
+    (chen : ChenGaussianCumulantBound.{u}) : weightedSumConverseStatement W α p₁ p₂ := by
   intro hW hOpt hGap hRank hTwo ε
   exact converse source hW hOpt hGap hRank hTwo (inner ε) tan subGauss
-    (DMMAC.lemmaTen source comp hua tr conc chen hW hOpt hGap hRank hTwo (inner ε))
+    (DMMAC.cell_characteristic_gaussian_limit source comp hua tr conc chen hW hOpt hGap hRank hTwo (inner ε))
 
 end
 end DMMAC.Submission.CellIntegral

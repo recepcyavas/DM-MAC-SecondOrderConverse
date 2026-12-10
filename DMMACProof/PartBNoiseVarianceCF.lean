@@ -39,7 +39,7 @@ private theorem gaussianCF_eq_exp (v : ℝ) :
 /-- The projected channel-noise part of Lemma 10. The conditional
 characteristic function uses the channel at fixed messages. Its error is
 averaged over the two independent retained message laws. -/
-theorem lemmaTen_noise_cf (hW : ∀ a y, 0 < W.transition a y)
+theorem cell_noise_characteristic_approximation (hW : ∀ a y, 0 < W.transition a y)
     (c : OptimalCodeSequence W ε α) (r : RectangleSequence c)
     (P : ∀ k, Finpartition (univ : Finset (r k).first))
     (S : ∀ k, Finpartition (univ : Finset (r k).second))
@@ -75,7 +75,7 @@ theorem lemmaTen_noise_cf (hW : ∀ a y, 0 < W.transition a y)
   have hδ : Tendsto δ atTop (𝓝 0) := by
     simpa only [δ,Function.comp_apply,div_eq_mul_inv,mul_zero] using
       (tendsto_inv_atTop_zero.comp hSqrt).const_mul (2*Real.exp 1*C^3)
-  have hV := lemmaTen_noise_variance hW c r P S hp₀ hq₀ u hKΦ hb hbad
+  have hV := cell_noise_variance_limit hW c r P S hp₀ hq₀ u hKΦ hb hbad
   have hUpper := hδ.add (hV.const_mul (1/2:ℝ))
   simp only [mul_zero,add_zero] at hUpper
   have hμ (k : ℕ) : IsPMF (μ k) := by

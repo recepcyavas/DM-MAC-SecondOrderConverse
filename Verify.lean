@@ -42,19 +42,19 @@ run_cmd do
   if count == 0 then throwError "No project declarations found"
   logInfo m!"Audited {count} declarations in {modules.toList.length} modules. Transitive axioms: {seen.toList}"
 
-#print axioms DMMAC.Submission.theoremOne
-#print axioms DMMAC.Submission.theoremTwo
-#print axioms DMMAC.Submission.corollaryOne
-#print axioms DMMAC.BinaryAdditive.propositionOne
-#print axioms DMMAC.Submission.propositionTwo
-#print axioms DMMAC.Submission.propositionThree
-#print axioms DMMAC.Submission.propositionFour
-#print axioms DMMAC.Submission.theoremThree
-#print axioms DMMAC.Submission.propositionFive
+#print axioms DMMAC.Submission.weightedSumRate_secondOrder_achievability
+#print axioms DMMAC.Submission.weightedSumRate_secondOrder_converse
+#print axioms DMMAC.Submission.weightedSumRate_secondOrder_expansion
+#print axioms DMMAC.BinaryAdditive.binaryAdditive_converse_hypotheses
+#print axioms DMMAC.Submission.iid_coefficient_le_constantComposition_eq_iff
+#print axioms DMMAC.Submission.exists_retained_rectangle
+#print axioms DMMAC.Submission.dependentInputs_strict_secondOrder_gain
+#print axioms DMMAC.Submission.generalizedAdder_secondOrder_expansion
+#print axioms DMMAC.Submission.adderExamples_fullSupport_and_expansion
 #print axioms DMMAC.Submission.scalar_bound_at_optimizer
 #print axioms DMMAC.AsymmetricExample.strict_for_every_error
-#print axioms DMMAC.Submission.CellIntegral.lemmaTwelve
+#print axioms DMMAC.Submission.CellIntegral.exists_cell_pair_with_weak_limit
 #print axioms DMMAC.Submission.generalizedAdder_fixedFloor_bounds
 #print axioms DMMAC.Genericity.sharpAlphabet
-#print axioms DMMAC.Genericity.paperRemark
+#print axioms DMMAC.Genericity.almostEvery_channel_satisfies_converse_hypotheses
 

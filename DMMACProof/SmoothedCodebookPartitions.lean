@@ -108,7 +108,7 @@ variable {W : Channel X₁ X₂ Y} {ε : Set.Ioo (0:ℝ) 1} {α : Set.Ioc (0:ℝ
 
 /-- Form the two actual good partitions once the label mean bound has been
 proved with the smoothed divergence scale. -/
-theorem smoothed_lemmaFour_of_mean_bounds
+theorem smoothed_codebook_partitions_of_mean_bounds
     {s₁ : X₁ → ℝ} {s₂ : X₂ → ℝ} (hs₁ : IsPMF s₁) (hs₂ : IsPMF s₂)
     (hf₁ : ∀ x, 0 < s₁ x) (hf₂ : ∀ x, 0 < s₂ x)
     (source : VershyninSubgaussian.{0})

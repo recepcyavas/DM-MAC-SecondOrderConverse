@@ -138,7 +138,7 @@ variable {W : Channel X₁ X₂ Y} {ε : Set.Ioo (0:ℝ) 1} {α : Set.Ioc (0:ℝ
 
 /-- The conditional noise variance converges in mean under the original
 retained message law, in each fixed direction. -/
-theorem lemmaTen_noise_variance (hW : ∀ a y, 0 < W.transition a y)
+theorem cell_noise_variance_limit (hW : ∀ a y, 0 < W.transition a y)
     (c : OptimalCodeSequence W ε α) (r : RectangleSequence c)
     (P : ∀ k, Finpartition (univ : Finset (r k).first))
     (S : ∀ k, Finpartition (univ : Finset (r k).second))

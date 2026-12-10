@@ -325,7 +325,7 @@ theorem two_use (h₁ : firstNoise e false ≠ 1/2) (h₂ : secondNoise e false 
 
 /-- Proposition 1. These are all the hypotheses of the converse at the
 uniform product law, for every positive admissible weight. -/
-theorem propositionOne (α : Set.Ioc (0:ℝ) 1)
+theorem binaryAdditive_converse_hypotheses (α : Set.Ioc (0:ℝ) 1)
     (hpos : ∀ x, 0 < e x) (h₁ : firstNoise e false ≠ 1/2) (h₂ : secondNoise e false ≠ 1/2)
     (hdep : e ≠ prodDist (firstNoise e) (secondNoise e)) :
     (∀ x y, 0 < (channel he).transition x y) ∧

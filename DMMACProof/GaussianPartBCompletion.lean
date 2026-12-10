@@ -50,7 +50,7 @@ theorem charFun_dispersion_split (W : Channel X₁ X₂ Y) {p₁ : X₁ → ℝ}
 
 /-- The final summation in Lemma 10. Each of the two scalar errors is averaged
 under its proper finite retained law. -/
-theorem lemmaTen_projection_of_component_limits
+theorem cell_projection_of_component_limits
     {p₁ : X₁ → ℝ} {p₂ : X₂ → ℝ} (h₁ : IsPMF p₁) (h₂ : IsPMF p₂)
     (c : OptimalCodeSequence W ε α) (r : RectangleSequence c)
     (P : ∀ k, Finpartition (univ : Finset (r k).first))
