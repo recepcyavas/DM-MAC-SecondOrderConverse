@@ -12,16 +12,25 @@ jobs:
       LEAN_NUM_THREADS: '2'
     steps:
       - name: Check out the proof sources
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           persist-credentials: false
+      - name: Reserve disk space for Lean and mathlib
+        run: |
+          df -h /
+          # This disposable runner needs the standard system tools and Lean.
+          sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL
+          df -h /
       - name: Install the pinned toolchain
         run: |
           curl --proto '=https' --tlsv1.2 -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
           "$HOME/.elan/bin/lean" --version
       - name: Fetch the pinned libraries and mathlib cache
-        run: lake exe cache get
+        run: |
+          lake exe cache get
+          lake exe cache clean!
+          df -h /
       - name: Compile the proof modules
         run: time lake build
       - name: Audit all imported project declarations
